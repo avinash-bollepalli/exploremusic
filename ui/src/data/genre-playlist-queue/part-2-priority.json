@@ -1,0 +1,1586 @@
+[
+ {
+  "id": "hymn",
+  "name": "Hymn"
+ },
+ {
+  "id": "coptic-hymn",
+  "name": "Coptic Hymn"
+ },
+ {
+  "id": "idm",
+  "name": "IDM"
+ },
+ {
+  "id": "abstract-idm",
+  "name": "Abstract IDM"
+ },
+ {
+  "id": "deep-idm",
+  "name": "Deep IDM"
+ },
+ {
+  "id": "idol-pop",
+  "name": "Idol Pop"
+ },
+ {
+  "id": "idol-kayo",
+  "name": "Idol Kayo"
+ },
+ {
+  "id": "industrial-techno",
+  "name": "Industrial Techno"
+ },
+ {
+  "id": "instrumental",
+  "name": "Instrumental"
+ },
+ {
+  "id": "calming-instrumental",
+  "name": "Calming Instrumental"
+ },
+ {
+  "id": "carnatic-instrumental",
+  "name": "Carnatic Instrumental"
+ },
+ {
+  "id": "christmas-instrumental",
+  "name": "Christmas Instrumental"
+ },
+ {
+  "id": "fado-instrumental",
+  "name": "Fado Instrumental"
+ },
+ {
+  "id": "instrumental-death-metal",
+  "name": "Instrumental Death Metal"
+ },
+ {
+  "id": "instrumental-post-rock",
+  "name": "Instrumental Post-Rock"
+ },
+ {
+  "id": "instrumental-stoner-rock",
+  "name": "Instrumental Stoner Rock"
+ },
+ {
+  "id": "lds-instrumental",
+  "name": "LDS Instrumental"
+ },
+ {
+  "id": "musica-evangelica-instrumental",
+  "name": "Musica Evangelica Instrumental"
+ },
+ {
+  "id": "musica-instrumental-cristiana",
+  "name": "Musica Instrumental Cristiana"
+ },
+ {
+  "id": "vgm-instrumental",
+  "name": "VGM Instrumental"
+ },
+ {
+  "id": "instrumental-hip-hop",
+  "name": "Instrumental Hip Hop"
+ },
+ {
+  "id": "chill-abstract-hip-hop",
+  "name": "Chill Abstract Hip Hop"
+ },
+ {
+  "id": "internet-meme-core",
+  "name": "Internet/Meme Core"
+ },
+ {
+  "id": "dariacore",
+  "name": "Dariacore"
+ },
+ {
+  "id": "inuit",
+  "name": "Inuit"
+ },
+ {
+  "id": "inuit-pop",
+  "name": "Inuit Pop"
+ },
+ {
+  "id": "inuit-traditional",
+  "name": "Inuit Traditional"
+ },
+ {
+  "id": "italo-disco",
+  "name": "Italo Disco"
+ },
+ {
+  "id": "italo-dance",
+  "name": "Italo Dance"
+ },
+ {
+  "id": "jangle-pop",
+  "name": "Jangle Pop"
+ },
+ {
+  "id": "modern-jangle-pop",
+  "name": "Modern Jangle Pop"
+ },
+ {
+  "id": "jazz-fusion-lo-fi",
+  "name": "Jazz Fusion/Lo-Fi"
+ },
+ {
+  "id": "chillhop",
+  "name": "Chillhop"
+ },
+ {
+  "id": "jazz-boom-bap",
+  "name": "Jazz Boom Bap"
+ },
+ {
+  "id": "jazz-house",
+  "name": "Jazz House"
+ },
+ {
+  "id": "jackin-house",
+  "name": "Jackin\\"
+ },
+ {
+  "id": "jewish",
+  "name": "Jewish"
+ },
+ {
+  "id": "jewish-hip-hop",
+  "name": "Jewish Hip Hop"
+ },
+ {
+  "id": "karbi",
+  "name": "Karbi"
+ },
+ {
+  "id": "karbi-pop",
+  "name": "Karbi Pop"
+ },
+ {
+  "id": "kashmiri",
+  "name": "Kashmiri"
+ },
+ {
+  "id": "kashmiri-hip-hop",
+  "name": "Kashmiri Hip Hop"
+ },
+ {
+  "id": "kashmiri-pop",
+  "name": "Kashmiri Pop"
+ },
+ {
+  "id": "khasi",
+  "name": "Khasi"
+ },
+ {
+  "id": "khasi-pop",
+  "name": "Khasi Pop"
+ },
+ {
+  "id": "khmer-cambodian",
+  "name": "Khmer (Cambodian)"
+ },
+ {
+  "id": "khmer",
+  "name": "Khmer"
+ },
+ {
+  "id": "khmer-hip-hop",
+  "name": "Khmer Hip Hop"
+ },
+ {
+  "id": "khortha",
+  "name": "Khortha"
+ },
+ {
+  "id": "khortha-pop",
+  "name": "Khortha Pop"
+ },
+ {
+  "id": "kinnauri",
+  "name": "Kinnauri"
+ },
+ {
+  "id": "kinnauri-pop",
+  "name": "Kinnauri Pop"
+ },
+ {
+  "id": "kizomba",
+  "name": "Kizomba"
+ },
+ {
+  "id": "kizomba-antigas",
+  "name": "Kizomba Antigas"
+ },
+ {
+  "id": "kizomba-cabo-verdiana",
+  "name": "Kizomba Cabo-Verdiana"
+ },
+ {
+  "id": "kokborok",
+  "name": "Kokborok"
+ },
+ {
+  "id": "kokborok-pop",
+  "name": "Kokborok Pop"
+ },
+ {
+  "id": "kompa",
+  "name": "Kompa"
+ },
+ {
+  "id": "kompa-chretien",
+  "name": "Kompa Chretien"
+ },
+ {
+  "id": "kompa-gouyad",
+  "name": "Kompa Gouyad"
+ },
+ {
+  "id": "konkani",
+  "name": "Konkani"
+ },
+ {
+  "id": "classic-konkani-pop",
+  "name": "Classic Konkani Pop"
+ },
+ {
+  "id": "konkani-pop",
+  "name": "Konkani Pop"
+ },
+ {
+  "id": "kuduro",
+  "name": "Kuduro"
+ },
+ {
+  "id": "kuduro-antigo",
+  "name": "Kuduro Antigo"
+ },
+ {
+  "id": "liquid-dnb",
+  "name": "Liquid DnB"
+ },
+ {
+  "id": "liquid-funk",
+  "name": "Liquid Funk"
+ },
+ {
+  "id": "lounge-easy-listening",
+  "name": "Lounge/Easy Listening"
+ },
+ {
+  "id": "exotica",
+  "name": "Exotica"
+ },
+ {
+  "id": "lounge-house",
+  "name": "Lounge House"
+ },
+ {
+  "id": "sunset-lounge",
+  "name": "Sunset Lounge"
+ },
+ {
+  "id": "lullaby",
+  "name": "Lullaby"
+ },
+ {
+  "id": "bornehistorier",
+  "name": "Bornehistorier"
+ },
+ {
+  "id": "instrumental-lullaby",
+  "name": "Instrumental Lullaby"
+ },
+ {
+  "id": "manipuri",
+  "name": "Manipuri"
+ },
+ {
+  "id": "manipuri-pop",
+  "name": "Manipuri Pop"
+ },
+ {
+  "id": "maori",
+  "name": "Maori"
+ },
+ {
+  "id": "waiata-maori",
+  "name": "Waiata Maori"
+ },
+ {
+  "id": "marathi",
+  "name": "Marathi"
+ },
+ {
+  "id": "marathi-balgeet",
+  "name": "Marathi Balgeet"
+ },
+ {
+  "id": "marathi-devotional",
+  "name": "Marathi Devotional"
+ },
+ {
+  "id": "marathi-hip-hop",
+  "name": "Marathi Hip Hop"
+ },
+ {
+  "id": "marwadi",
+  "name": "Marwadi"
+ },
+ {
+  "id": "medieval",
+  "name": "Medieval"
+ },
+ {
+  "id": "medieval-folk",
+  "name": "Medieval Folk"
+ },
+ {
+  "id": "medieval-rock",
+  "name": "Medieval Rock"
+ },
+ {
+  "id": "meditation-new-age",
+  "name": "Meditation/New Age"
+ },
+ {
+  "id": "528hz",
+  "name": "528Hz"
+ },
+ {
+  "id": "binaural",
+  "name": "Binaural"
+ },
+ {
+  "id": "healing-hz",
+  "name": "Healing Hz"
+ },
+ {
+  "id": "new-age-piano",
+  "name": "New Age Piano"
+ },
+ {
+  "id": "reiki",
+  "name": "Reiki"
+ },
+ {
+  "id": "solfeggio-product",
+  "name": "Solfeggio Product"
+ },
+ {
+  "id": "mediterranean-traditional",
+  "name": "Mediterranean Traditional"
+ },
+ {
+  "id": "ancient-mediterranean",
+  "name": "Ancient Mediterranean"
+ },
+ {
+  "id": "melanesian",
+  "name": "Melanesian"
+ },
+ {
+  "id": "melanesian-pop",
+  "name": "Melanesian Pop"
+ },
+ {
+  "id": "melodic-rap",
+  "name": "Melodic Rap"
+ },
+ {
+  "id": "melodic-drill",
+  "name": "Melodic Drill"
+ },
+ {
+  "id": "meme-music",
+  "name": "Meme Music"
+ },
+ {
+  "id": "meme",
+  "name": "Meme"
+ },
+ {
+  "id": "meme-rap",
+  "name": "Meme Rap"
+ },
+ {
+  "id": "merengue",
+  "name": "Merengue"
+ },
+ {
+  "id": "merengue-tipico",
+  "name": "Merengue Tipico"
+ },
+ {
+  "id": "mewati",
+  "name": "Mewati"
+ },
+ {
+  "id": "mewati-pop",
+  "name": "Mewati Pop"
+ },
+ {
+  "id": "minimal-techno",
+  "name": "Minimal Techno"
+ },
+ {
+  "id": "berlin-minimal-techno",
+  "name": "Berlin Minimal Techno"
+ },
+ {
+  "id": "dark-minimal-techno",
+  "name": "Dark Minimal Techno"
+ },
+ {
+  "id": "deep-minimal-techno",
+  "name": "Deep Minimal Techno"
+ },
+ {
+  "id": "hard-minimal-techno",
+  "name": "Hard Minimal Techno"
+ },
+ {
+  "id": "minimal-dnb",
+  "name": "Minimal DnB"
+ },
+ {
+  "id": "minimal-dub",
+  "name": "Minimal Dub"
+ },
+ {
+  "id": "minimal-dubstep",
+  "name": "Minimal Dubstep"
+ },
+ {
+  "id": "minimal-tech-house",
+  "name": "Minimal Tech House"
+ },
+ {
+  "id": "minimal-wave",
+  "name": "Minimal Wave"
+ },
+ {
+  "id": "minimal-synth",
+  "name": "Minimal Synth"
+ },
+ {
+  "id": "mizo",
+  "name": "Mizo"
+ },
+ {
+  "id": "mizo-gospel",
+  "name": "Mizo Gospel"
+ },
+ {
+  "id": "mizo-pop",
+  "name": "Mizo Pop"
+ },
+ {
+  "id": "motown",
+  "name": "Motown"
+ },
+ {
+  "id": "deep-motown",
+  "name": "Deep Motown"
+ },
+ {
+  "id": "musical-theatre-soundtrack",
+  "name": "Musical Theatre/Soundtrack"
+ },
+ {
+  "id": "broadway",
+  "name": "Broadway"
+ },
+ {
+  "id": "hollywood",
+  "name": "Hollywood"
+ },
+ {
+  "id": "movie-tunes",
+  "name": "Movie Tunes"
+ },
+ {
+  "id": "show-tunes",
+  "name": "Show Tunes"
+ },
+ {
+  "id": "vintage-broadway",
+  "name": "Vintage Broadway"
+ },
+ {
+  "id": "vintage-hollywood",
+  "name": "Vintage Hollywood"
+ },
+ {
+  "id": "musique-concrete-sound-art",
+  "name": "Musique Concrete/Sound Art"
+ },
+ {
+  "id": "acousmatic",
+  "name": "Acousmatic"
+ },
+ {
+  "id": "electroacoustic-composition",
+  "name": "Electroacoustic Composition"
+ },
+ {
+  "id": "electroacoustic-improvisation",
+  "name": "Electroacoustic Improvisation"
+ },
+ {
+  "id": "field-recording",
+  "name": "Field Recording"
+ },
+ {
+  "id": "hauntology",
+  "name": "Hauntology"
+ },
+ {
+  "id": "modern-electroacoustic",
+  "name": "Modern Electroacoustic"
+ },
+ {
+  "id": "musique-concrete",
+  "name": "Musique Concrete"
+ },
+ {
+  "id": "plunderphonics",
+  "name": "Plunderphonics"
+ },
+ {
+  "id": "sound-collage",
+  "name": "Sound Collage"
+ },
+ {
+  "id": "nagpuri",
+  "name": "Nagpuri"
+ },
+ {
+  "id": "nagpuri-pop",
+  "name": "Nagpuri Pop"
+ },
+ {
+  "id": "nasheed",
+  "name": "Nasheed"
+ },
+ {
+  "id": "sholawat",
+  "name": "Sholawat"
+ },
+ {
+  "id": "neo-classical",
+  "name": "Neo-Classical"
+ },
+ {
+  "id": "neurofunk",
+  "name": "Neurofunk"
+ },
+ {
+  "id": "neurostep",
+  "name": "Neurostep"
+ },
+ {
+  "id": "noise",
+  "name": "Noise"
+ },
+ {
+  "id": "black-noise",
+  "name": "Black Noise"
+ },
+ {
+  "id": "harsh-noise-wall",
+  "name": "Harsh Noise Wall"
+ },
+ {
+  "id": "japanoise",
+  "name": "Japanoise"
+ },
+ {
+  "id": "noise-pop",
+  "name": "Noise Pop"
+ },
+ {
+  "id": "noise-punk",
+  "name": "Noise Punk"
+ },
+ {
+  "id": "noisecore",
+  "name": "Noisecore"
+ },
+ {
+  "id": "power-noise",
+  "name": "Power Noise"
+ },
+ {
+  "id": "rock-noise",
+  "name": "Rock Noise"
+ },
+ {
+  "id": "norteno",
+  "name": "Norteno"
+ },
+ {
+  "id": "deep-norteno",
+  "name": "Deep Norteno"
+ },
+ {
+  "id": "norteno-sax",
+  "name": "Norteno-Sax"
+ },
+ {
+  "id": "rap-norteno-chileno",
+  "name": "Rap Norteno Chileno"
+ },
+ {
+  "id": "northern-soul",
+  "name": "Northern Soul"
+ },
+ {
+  "id": "deep-northern-soul",
+  "name": "Deep Northern Soul"
+ },
+ {
+  "id": "odia",
+  "name": "Odia"
+ },
+ {
+  "id": "odia-bhajan",
+  "name": "Odia Bhajan"
+ },
+ {
+  "id": "odia-pop",
+  "name": "Odia Pop"
+ },
+ {
+  "id": "oi-punk",
+  "name": "Oi! Punk"
+ },
+ {
+  "id": "american-oi",
+  "name": "American Oi"
+ },
+ {
+  "id": "oi",
+  "name": "Oi"
+ },
+ {
+  "id": "skinhead-oi",
+  "name": "Skinhead Oi"
+ },
+ {
+  "id": "okinawan-japanese",
+  "name": "Okinawan (Japanese)"
+ },
+ {
+  "id": "okinawan-folk",
+  "name": "Okinawan Folk"
+ },
+ {
+  "id": "okinawan-pop",
+  "name": "Okinawan Pop"
+ },
+ {
+  "id": "old-time-appalachian-folk",
+  "name": "Old-Time/Appalachian Folk"
+ },
+ {
+  "id": "appalachian-folk",
+  "name": "Appalachian Folk"
+ },
+ {
+  "id": "modern-old-time",
+  "name": "Modern Old-Time"
+ },
+ {
+  "id": "old-time",
+  "name": "Old-Time"
+ },
+ {
+  "id": "old-time-fiddle",
+  "name": "Old-Time Fiddle"
+ },
+ {
+  "id": "vintage-old-time",
+  "name": "Vintage Old-Time"
+ },
+ {
+  "id": "orchestral",
+  "name": "Orchestral"
+ },
+ {
+  "id": "american-orchestra",
+  "name": "American Orchestra"
+ },
+ {
+  "id": "chamber-orchestra",
+  "name": "Chamber Orchestra"
+ },
+ {
+  "id": "fictitious-orchestra",
+  "name": "Fictitious Orchestra"
+ },
+ {
+  "id": "historic-orchestral-performance",
+  "name": "Historic Orchestral Performance"
+ },
+ {
+  "id": "jazz-orchestra",
+  "name": "Jazz Orchestra"
+ },
+ {
+  "id": "mans-orchestra",
+  "name": "Man\\"
+ },
+ {
+  "id": "nordic-orchestra",
+  "name": "Nordic Orchestra"
+ },
+ {
+  "id": "orchestra",
+  "name": "Orchestra"
+ },
+ {
+  "id": "orchestral-performance",
+  "name": "Orchestral Performance"
+ },
+ {
+  "id": "orchestral-soundtrack",
+  "name": "Orchestral Soundtrack"
+ },
+ {
+  "id": "pops-orchestra",
+  "name": "Pops Orchestra"
+ },
+ {
+  "id": "symphonic-rock",
+  "name": "Symphonic Rock"
+ },
+ {
+  "id": "p-funk",
+  "name": "P-Funk"
+ },
+ {
+  "id": "deep-funk",
+  "name": "Deep Funk"
+ },
+ {
+  "id": "trap-funk",
+  "name": "Trap Funk"
+ },
+ {
+  "id": "pacific-islander",
+  "name": "Pacific Islander"
+ },
+ {
+  "id": "pacific-islands-gospel",
+  "name": "Pacific Islands Gospel"
+ },
+ {
+  "id": "pacific-islands-pop",
+  "name": "Pacific Islands Pop"
+ },
+ {
+  "id": "pagode",
+  "name": "Pagode"
+ },
+ {
+  "id": "pagode-baiano",
+  "name": "Pagode Baiano"
+ },
+ {
+  "id": "pagode-novo",
+  "name": "Pagode Novo"
+ },
+ {
+  "id": "papuan",
+  "name": "Papuan"
+ },
+ {
+  "id": "papuan-traditional",
+  "name": "Papuan Traditional"
+ },
+ {
+  "id": "percussion-music",
+  "name": "Percussion Music"
+ },
+ {
+  "id": "african-percussion",
+  "name": "African Percussion"
+ },
+ {
+  "id": "classical-percussion",
+  "name": "Classical Percussion"
+ },
+ {
+  "id": "persian",
+  "name": "Persian"
+ },
+ {
+  "id": "classic-persian-pop",
+  "name": "Classic Persian Pop"
+ },
+ {
+  "id": "persian-alternative",
+  "name": "Persian Alternative"
+ },
+ {
+  "id": "persian-drill",
+  "name": "Persian Drill"
+ },
+ {
+  "id": "persian-electronic",
+  "name": "Persian Electronic"
+ },
+ {
+  "id": "persian-hip-hop",
+  "name": "Persian Hip Hop"
+ },
+ {
+  "id": "persian-melodic-rap",
+  "name": "Persian Melodic Rap"
+ },
+ {
+  "id": "persian-neo-traditional",
+  "name": "Persian Neo-Traditional"
+ },
+ {
+  "id": "persian-poetry",
+  "name": "Persian Poetry"
+ },
+ {
+  "id": "persian-pop",
+  "name": "Persian Pop"
+ },
+ {
+  "id": "persian-rock",
+  "name": "Persian Rock"
+ },
+ {
+  "id": "persian-sad-rap",
+  "name": "Persian Sad Rap"
+ },
+ {
+  "id": "persian-traditional",
+  "name": "Persian Traditional"
+ },
+ {
+  "id": "persian-trap",
+  "name": "Persian Trap"
+ },
+ {
+  "id": "persian-underground-hip-hop",
+  "name": "Persian Underground Hip Hop"
+ },
+ {
+  "id": "piano",
+  "name": "Piano"
+ },
+ {
+  "id": "historic-piano-performance",
+  "name": "Historic Piano Performance"
+ },
+ {
+  "id": "jazz-piano",
+  "name": "Jazz Piano"
+ },
+ {
+  "id": "modern-jazz-piano",
+  "name": "Modern Jazz Piano"
+ },
+ {
+  "id": "piano-cover",
+  "name": "Piano Cover"
+ },
+ {
+  "id": "piano-mpb",
+  "name": "Piano Mpb"
+ },
+ {
+  "id": "prepared-piano",
+  "name": "Prepared Piano"
+ },
+ {
+  "id": "plena",
+  "name": "Plena"
+ },
+ {
+  "id": "bomba-y-plena",
+  "name": "Bomba Y Plena"
+ },
+ {
+  "id": "plena-uruguaya",
+  "name": "Plena Uruguaya"
+ },
+ {
+  "id": "plugg",
+  "name": "Plugg"
+ },
+ {
+  "id": "dark-plugg",
+  "name": "Dark Plugg"
+ },
+ {
+  "id": "dream-plugg",
+  "name": "Dream Plugg"
+ },
+ {
+  "id": "emoplugg",
+  "name": "Emoplugg"
+ },
+ {
+  "id": "plugg-en-espanol",
+  "name": "Plugg En Espanol"
+ },
+ {
+  "id": "plugg-francais",
+  "name": "Plugg Francais"
+ },
+ {
+  "id": "pluggnb",
+  "name": "Pluggnb"
+ },
+ {
+  "id": "polynesian",
+  "name": "Polynesian"
+ },
+ {
+  "id": "polynesian-hip-hop",
+  "name": "Polynesian Hip Hop"
+ },
+ {
+  "id": "polynesian-traditional",
+  "name": "Polynesian Traditional"
+ },
+ {
+  "id": "pop-emo",
+  "name": "Pop Emo"
+ },
+ {
+  "id": "deep-pop-emo",
+  "name": "Deep Pop Emo"
+ },
+ {
+  "id": "porro",
+  "name": "Porro"
+ },
+ {
+  "id": "cumbia-amazonica",
+  "name": "Cumbia Amazonica"
+ },
+ {
+  "id": "cumbia-del-sureste",
+  "name": "Cumbia Del Sureste"
+ },
+ {
+  "id": "cumbia-ecuatoriana",
+  "name": "Cumbia Ecuatoriana"
+ },
+ {
+  "id": "cumbia-funk",
+  "name": "Cumbia Funk"
+ },
+ {
+  "id": "cumbia-lagunera",
+  "name": "Cumbia Lagunera"
+ },
+ {
+  "id": "cumbia-peruana",
+  "name": "Cumbia Peruana"
+ },
+ {
+  "id": "cumbia-pop",
+  "name": "Cumbia Pop"
+ },
+ {
+  "id": "cumbia-salvadorena",
+  "name": "Cumbia Salvadorena"
+ },
+ {
+  "id": "cumbia-surena",
+  "name": "Cumbia Surena"
+ },
+ {
+  "id": "cumbia-uruguaya",
+  "name": "Cumbia Uruguaya"
+ },
+ {
+  "id": "cumbia-villera",
+  "name": "Cumbia Villera"
+ },
+ {
+  "id": "nu-cumbia",
+  "name": "Nu-Cumbia"
+ },
+ {
+  "id": "praise",
+  "name": "Praise"
+ },
+ {
+  "id": "classic-praise",
+  "name": "Classic Praise"
+ },
+ {
+  "id": "primitive-raw",
+  "name": "Primitive/Raw"
+ },
+ {
+  "id": "american-primitive",
+  "name": "American Primitive"
+ },
+ {
+  "id": "progressive-metal",
+  "name": "Progressive Metal"
+ },
+ {
+  "id": "instrumental-progressive-metal",
+  "name": "Instrumental Progressive Metal"
+ },
+ {
+  "id": "melodic-progressive-metal",
+  "name": "Melodic Progressive Metal"
+ },
+ {
+  "id": "progressive-metalcore",
+  "name": "Progressive Metalcore"
+ },
+ {
+  "id": "big-room",
+  "name": "Big Room"
+ },
+ {
+  "id": "classic-house",
+  "name": "Classic House"
+ },
+ {
+  "id": "deep-euro-house",
+  "name": "Deep Euro House"
+ },
+ {
+  "id": "deep-groove-house",
+  "name": "Deep Groove House"
+ },
+ {
+  "id": "filter-house",
+  "name": "Filter House"
+ },
+ {
+  "id": "float-house",
+  "name": "Float House"
+ },
+ {
+  "id": "nordic-house",
+  "name": "Nordic House"
+ },
+ {
+  "id": "soulful-house",
+  "name": "Soulful House"
+ },
+ {
+  "id": "tribal-house",
+  "name": "Tribal House"
+ },
+ {
+  "id": "vapor-house",
+  "name": "Vapor House"
+ },
+ {
+  "id": "vinahouse",
+  "name": "Vinahouse"
+ },
+ {
+  "id": "hyperpop-en-espanol",
+  "name": "Hyperpop en Espanol"
+ },
+ {
+  "id": "hyperpop-francais",
+  "name": "Hyperpop Francais"
+ },
+ {
+  "id": "deep-indie-pop",
+  "name": "Deep Indie Pop"
+ },
+ {
+  "id": "indie-poptimism",
+  "name": "Indie Poptimism"
+ },
+ {
+  "id": "deep-indie-rock",
+  "name": "Deep Indie Rock"
+ },
+ {
+  "id": "pittsburgh-indie-rock",
+  "name": "Pittsburgh Indie Rock"
+ },
+ {
+  "id": "electro-industrial",
+  "name": "Electro-Industrial"
+ },
+ {
+  "id": "industrial-hardcore",
+  "name": "Industrial Hardcore"
+ },
+ {
+  "id": "industrial-hip-hop",
+  "name": "Industrial Hip Hop"
+ },
+ {
+  "id": "industrial-noise",
+  "name": "Industrial Noise"
+ },
+ {
+  "id": "martial-industrial",
+  "name": "Martial Industrial"
+ },
+ {
+  "id": "dark-jazz",
+  "name": "Dark Jazz"
+ },
+ {
+  "id": "dinner-jazz",
+  "name": "Dinner Jazz"
+ },
+ {
+  "id": "ecm-style-jazz",
+  "name": "ECM-Style Jazz"
+ },
+ {
+  "id": "ethio-jazz",
+  "name": "Ethio-Jazz"
+ },
+ {
+  "id": "galician-jazz",
+  "name": "Galician Jazz"
+ },
+ {
+  "id": "hot-jazz",
+  "name": "Hot Jazz"
+ },
+ {
+  "id": "jazz-caraibes",
+  "name": "Jazz Caraibes"
+ },
+ {
+  "id": "jazz-catala",
+  "name": "Jazz Catala"
+ },
+ {
+  "id": "jazz-composition",
+  "name": "Jazz Composition"
+ },
+ {
+  "id": "jazz-cover",
+  "name": "Jazz Cover"
+ },
+ {
+  "id": "jazz-drums",
+  "name": "Jazz Drums"
+ },
+ {
+  "id": "jazz-funk",
+  "name": "Jazz Funk"
+ },
+ {
+  "id": "jazz-harp",
+  "name": "Jazz Harp"
+ },
+ {
+  "id": "jazz-puertorriqueno",
+  "name": "Jazz Puertorriqueno"
+ },
+ {
+  "id": "jazz-tico",
+  "name": "Jazz Tico"
+ },
+ {
+  "id": "jazz-venezolano",
+  "name": "Jazz Venezolano"
+ },
+ {
+  "id": "ska-jazz",
+  "name": "Ska Jazz"
+ },
+ {
+  "id": "trad-jazz-catala",
+  "name": "Trad Jazz Catala"
+ },
+ {
+  "id": "vintage-jazz",
+  "name": "Vintage Jazz"
+ },
+ {
+  "id": "progressive-jazz-fusion",
+  "name": "Progressive Jazz Fusion"
+ },
+ {
+  "id": "deep-latin-alternative",
+  "name": "Deep Latin Alternative"
+ },
+ {
+  "id": "deep-latin-christian",
+  "name": "Deep Latin Christian"
+ },
+ {
+  "id": "deep-latin-jazz",
+  "name": "Deep Latin Jazz"
+ },
+ {
+  "id": "latin-afrobeat",
+  "name": "Latin Afrobeat"
+ },
+ {
+  "id": "latin-alternative",
+  "name": "Latin Alternative"
+ },
+ {
+  "id": "latin-arena-pop",
+  "name": "Latin Arena Pop"
+ },
+ {
+  "id": "latin-christian",
+  "name": "Latin Christian"
+ },
+ {
+  "id": "latin-classical",
+  "name": "Latin Classical"
+ },
+ {
+  "id": "latin-funk",
+  "name": "Latin Funk"
+ },
+ {
+  "id": "latin-house",
+  "name": "Latin House"
+ },
+ {
+  "id": "latin-jazz",
+  "name": "Latin Jazz"
+ },
+ {
+  "id": "latin-metal",
+  "name": "Latin Metal"
+ },
+ {
+  "id": "latin-rock",
+  "name": "Latin Rock"
+ },
+ {
+  "id": "latin-tech-house",
+  "name": "Latin Tech House"
+ },
+ {
+  "id": "latin-worship",
+  "name": "Latin Worship"
+ },
+ {
+  "id": "latintronica",
+  "name": "Latintronica"
+ },
+ {
+  "id": "latinx-alternative",
+  "name": "Latinx Alternative"
+ },
+ {
+  "id": "lo-fi-chill",
+  "name": "Lo-Fi Chill"
+ },
+ {
+  "id": "lo-fi-latino",
+  "name": "Lo-Fi Latino"
+ },
+ {
+  "id": "lo-fi-sleep",
+  "name": "Lo-Fi Sleep"
+ },
+ {
+  "id": "lo-fi-study",
+  "name": "Lo-Fi Study"
+ },
+ {
+  "id": "mambo-chileno",
+  "name": "Mambo Chileno"
+ },
+ {
+  "id": "math-rock-latinoamericano",
+  "name": "Math Rock Latinoamericano"
+ },
+ {
+  "id": "alternative-metalcore",
+  "name": "Alternative Metalcore"
+ },
+ {
+  "id": "american-metalcore",
+  "name": "American Metalcore"
+ },
+ {
+  "id": "deep-melodic-metalcore",
+  "name": "Deep Melodic Metalcore"
+ },
+ {
+  "id": "deep-metalcore",
+  "name": "Deep Metalcore"
+ },
+ {
+  "id": "melodic-metalcore",
+  "name": "Melodic Metalcore"
+ },
+ {
+  "id": "metalcore-espanol",
+  "name": "Metalcore Espanol"
+ },
+ {
+  "id": "rap-metalcore",
+  "name": "Rap Metalcore"
+ },
+ {
+  "id": "neo-soul-jazz",
+  "name": "Neo Soul-Jazz"
+ },
+ {
+  "id": "dark-folk",
+  "name": "Dark Folk"
+ },
+ {
+  "id": "deep-neofolk",
+  "name": "Deep Neofolk"
+ },
+ {
+  "id": "nerdcore-brasileiro",
+  "name": "Nerdcore Brasileiro"
+ },
+ {
+  "id": "deep-new-wave",
+  "name": "Deep New Wave"
+ },
+ {
+  "id": "new-wave-of-osdm",
+  "name": "New Wave of OSDM"
+ },
+ {
+  "id": "new-wave-pop",
+  "name": "New Wave Pop"
+ },
+ {
+  "id": "yugoslav-new-wave",
+  "name": "Yugoslav New Wave"
+ },
+ {
+  "id": "nu-metalcore",
+  "name": "Nu-Metalcore"
+ },
+ {
+  "id": "opera-chorus",
+  "name": "Opera Chorus"
+ },
+ {
+  "id": "operatic-pop",
+  "name": "Operatic Pop"
+ },
+ {
+  "id": "operetta",
+  "name": "Operetta"
+ },
+ {
+  "id": "aggressive-phonk",
+  "name": "Aggressive Phonk"
+ },
+ {
+  "id": "anime-phonk",
+  "name": "Anime Phonk"
+ },
+ {
+  "id": "chill-phonk",
+  "name": "Chill Phonk"
+ },
+ {
+  "id": "drift-phonk",
+  "name": "Drift Phonk"
+ },
+ {
+  "id": "gym-phonk",
+  "name": "Gym Phonk"
+ },
+ {
+  "id": "memphis-phonk",
+  "name": "Memphis Phonk"
+ },
+ {
+  "id": "phonk-brasileiro",
+  "name": "Phonk Brasileiro"
+ },
+ {
+  "id": "chicago-pop-punk",
+  "name": "Chicago Pop Punk"
+ },
+ {
+  "id": "deep-power-pop-punk",
+  "name": "Deep Power-Pop Punk"
+ },
+ {
+  "id": "diy-pop-punk",
+  "name": "DIY Pop Punk"
+ },
+ {
+  "id": "power-pop-punk",
+  "name": "Power-Pop Punk"
+ },
+ {
+  "id": "socal-pop-punk",
+  "name": "SoCal Pop Punk"
+ },
+ {
+  "id": "texas-pop-punk",
+  "name": "Texas Pop Punk"
+ },
+ {
+  "id": "pop-rock-brasileiro",
+  "name": "Pop Rock Brasileiro"
+ },
+ {
+  "id": "post-post-hardcore",
+  "name": "Post-Post-Hardcore"
+ },
+ {
+  "id": "progressive-post-hardcore",
+  "name": "Progressive Post-Hardcore"
+ },
+ {
+  "id": "american-post-punk",
+  "name": "American Post-Punk"
+ },
+ {
+  "id": "balkan-post-punk",
+  "name": "Balkan Post-Punk"
+ },
+ {
+  "id": "baltic-post-punk",
+  "name": "Baltic Post-Punk"
+ },
+ {
+  "id": "dark-post-punk",
+  "name": "Dark Post-Punk"
+ },
+ {
+  "id": "post-punk-brasileiro",
+  "name": "Post-Punk Brasileiro"
+ },
+ {
+  "id": "ambient-post-rock",
+  "name": "Ambient Post-Rock"
+ },
+ {
+  "id": "american-post-rock",
+  "name": "American Post-Rock"
+ },
+ {
+  "id": "post-rock-latinoamericano",
+  "name": "Post-Rock Latinoamericano"
+ },
+ {
+  "id": "classic-progressive-house",
+  "name": "Classic Progressive House"
+ },
+ {
+  "id": "indietronica",
+  "name": "Indietronica"
+ },
+ {
+  "id": "jersey-club",
+  "name": "Jersey Club"
+ },
+ {
+  "id": "joropo",
+  "name": "Joropo"
+ },
+ {
+  "id": "keroncong",
+  "name": "Keroncong"
+ },
+ {
+  "id": "khaliji",
+  "name": "Khaliji"
+ },
+ {
+  "id": "krautrock",
+  "name": "Krautrock"
+ },
+ {
+  "id": "kwaito",
+  "name": "Kwaito"
+ },
+ {
+  "id": "laiko",
+  "name": "Laiko"
+ },
+ {
+  "id": "mezwed",
+  "name": "Mezwed"
+ },
+ {
+  "id": "microhouse",
+  "name": "Microhouse"
+ },
+ {
+  "id": "moombahton",
+  "name": "Moombahton"
+ },
+ {
+  "id": "new-beat",
+  "name": "New Beat"
+ },
+ {
+  "id": "new-romantic",
+  "name": "New Romantic"
+ },
+ {
+  "id": "nightcore",
+  "name": "Nightcore"
+ },
+ {
+  "id": "no-wave",
+  "name": "No Wave"
+ },
+ {
+  "id": "noise-rock",
+  "name": "Noise Rock"
+ },
+ {
+  "id": "organic-house",
+  "name": "Organic House"
+ },
+ {
+  "id": "outlaw-country",
+  "name": "Outlaw Country"
+ },
+ {
+  "id": "outsider-house",
+  "name": "Outsider House"
+ },
+ {
+  "id": "perreo",
+  "name": "Perreo"
+ },
+ {
+  "id": "piano-house",
+  "name": "Piano House"
+ },
+ {
+  "id": "piano-rock",
+  "name": "Piano Rock"
+ },
+ {
+  "id": "piseiro",
+  "name": "Piseiro"
+ },
+ {
+  "id": "pop-soul",
+  "name": "Pop Soul"
+ },
+ {
+  "id": "post-screamo",
+  "name": "Post-Screamo"
+ }
+]
