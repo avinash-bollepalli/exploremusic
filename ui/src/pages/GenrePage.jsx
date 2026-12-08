@@ -1,8 +1,11 @@
 import { useState, useEffect } from 'react'
 import { useParams, Link, useNavigate } from 'react-router-dom'
 import { genres } from '../data/genres'
+import { genrePlaylists } from '../data/genrePlaylists'
 import { getArtistsByGenre } from '../services/spotify'
 import ArtistCard from '../components/ArtistCard'
+import BpmGenreBadge from '../components/BpmGenreBadge'
+import GenrePlaylist from '../components/GenrePlaylist'
 import './GenrePage.css'
 
 export default function GenrePage() {
@@ -36,6 +39,14 @@ export default function GenrePage() {
   }, [genre])
 
   if (!genre) return null
+
+  // "The Sound of {genre}" Spotify playlist (see data/genrePlaylists.js)
+  const playlistId = genrePlaylists[genre.id]
+
+  // Child genres (see `family` in data/genres.js) — e.g. /genre/house lists
+  // Tech House, Deep House, etc. as their own flip badges, Explore-linking
+  // to their own page in turn.
+  const childGenres = genres.filter(g => g.family === genre.id)
 
   // Related genres (adjacent in list, by genre index)
   const currentIdx   = genres.findIndex(g => g.id === genreId)
@@ -73,6 +84,29 @@ export default function GenrePage() {
             </div>
           </div>
         </div>
+      </div>
+
+      {/* Sub-genres — children of this genre, see `family` in data/genres.js */}
+      {childGenres.length > 0 && (
+        <section className="sub-genres" aria-label={`${genre.name} sub-genres`}>
+          <div className="container">
+            <h2 className="sub-genres__title">
+              <span style={{ color: genre.color }}>{genre.name}</span> Sub-genres
+            </h2>
+            <div className="sub-genres__grid" role="list">
+              {childGenres.map(g => (
+                <div key={g.id} id={`sub-genre-${g.id}`} role="listitem">
+                  <BpmGenreBadge genre={g} />
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Playlist preview */}
+      <div className="container">
+        <GenrePlaylist playlistId={playlistId} color={genre.color} />
       </div>
 
       {/* Artists section */}

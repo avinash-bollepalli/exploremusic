@@ -1,0 +1,25 @@
+.genre-playlist {
+  padding: var(--space-2xl) 0 0;
+}
+.genre-playlist__title {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: var(--playlist-color, var(--txt-primary));
+}
+.genre-playlist__subtitle {
+  font-size: 0.875rem;
+  color: var(--txt-muted);
+  margin-bottom: var(--space-lg);
+}
+
+.genre-playlist__embed {
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.genre-playlist__embed iframe {
+  display: block;
+  border: none;
+  width: 100%;
+}

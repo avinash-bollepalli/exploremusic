@@ -66,3 +66,9 @@
 @media (max-width: 600px) {
   .bpm-matches__grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+.bpm-matches__empty {
+  text-align: center;
+  padding: var(--space-2xl);
+  color: var(--txt-muted);
+}

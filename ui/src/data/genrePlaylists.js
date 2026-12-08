@@ -652,4 +652,9 @@ export const genrePlaylists = {
   "oi-punk": "0QrUMIfELgl7gi1zYcCgq4",
   "mediterranean-traditional": "3NOxMf5RZTnCXdC3qrqCxB",
   "polynesian": "0TsFa6aPE0KgPXUT6kTFKk",
+  "trance": "5vBxJ3Y2DbAna3xBJpGz0z",
+  "Acid Techno": "1f0ODk7IQYTRx3PxZlCeAy",
+  "Riddim Dubstep": "5JemXUnCO5ULaqdFJG6d67",
+  "Tech House": "7HxEKL4NF7ZKakfTZiekTr",
+  "Acid House": "17buGP6jTSgqYoV4NwkMdX",
 }

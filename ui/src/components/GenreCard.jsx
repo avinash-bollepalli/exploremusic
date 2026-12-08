@@ -276,7 +276,6 @@ export default function GenreCard({
           </Link>
         </div>
         <div className="genre-badge__face genre-badge__face--back" aria-hidden={!flipped}>
-          <span className="genre-badge__band" />
           <h3 className="genre-badge__name genre-badge__name--small">{genre.bpmRange} BPM</h3>
           <ul className="genre-badge__list">
             {genre.genres.map((name) => (

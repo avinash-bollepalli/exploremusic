@@ -42,7 +42,7 @@
 }
 .bpm-badge__face--back {
   transform: rotateY(180deg);
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 .bpm-badge__band {
@@ -92,6 +92,17 @@
   text-align: center;
 }
 
+.bpm-badge__origin {
+  margin-top: 6px;
+  width: 100%;
+  padding: 0 8%;
+  font-size: 0.68rem;
+  font-style: italic;
+  line-height: 1.35;
+  color: var(--txt-muted);
+  text-align: center;
+}
+
 .bpm-badge__bio {
   margin-top: 8px;
   width: 100%;
@@ -100,4 +111,30 @@
   line-height: 1.45;
   color: var(--txt-secondary);
   text-align: center;
+}
+
+.bpm-badge__explore {
+  margin-top: auto;
+  margin-bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--card-color, var(--clr-primary));
+  text-decoration: none;
+}
+.bpm-badge__explore svg {
+  width: 14px;
+  height: 14px;
+  transition: transform var(--dur-fast) var(--ease-smooth);
+}
+.bpm-badge__explore:hover svg,
+.bpm-badge__explore:focus-visible svg {
+  transform: translateX(3px);
+}
+.bpm-badge__explore:focus-visible {
+  outline: 2px solid var(--clr-accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
 }

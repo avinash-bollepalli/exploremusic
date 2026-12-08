@@ -1,24 +1,26 @@
 import { useEffect } from 'react'
 import { useParams, Link, useNavigate } from 'react-router-dom'
-import { getGenresInRange } from '../utils/bpm'
+import { parseBpmRange, getParentGenresInRange } from '../utils/bpm'
 import BpmGenreBadge from '../components/BpmGenreBadge'
 import './BpmRangePage.css'
 
 export default function BpmRangePage() {
   const { range }  = useParams()
-  const navigate    = useNavigate()
-  const parsed      = range.split('-').map(Number)
-  const isValid     = parsed.length === 2 && !parsed.some(Number.isNaN)
-  const matches     = isValid ? getGenresInRange(parsed) : []
+  const navigate   = useNavigate()
+  const parsed     = parseBpmRange(range)
+  const isValid    = parsed !== null
+  const { low, high, openEnded } = parsed || {}
+  // Only parent/standalone genres show here — a genre's own page (reached
+  // via its badge's Explore link) is where its child genres live.
+  const matches    = isValid ? getParentGenresInRange(range) : []
 
-  // Redirect if the range is malformed or matches nothing
+  // Redirect only if the range itself is malformed — a valid range with no
+  // catalogued genres yet still gets its own page (see matches.length below).
   useEffect(() => {
-    if (matches.length === 0) navigate('/', { replace: true })
-  }, [matches.length, navigate])
+    if (!isValid) navigate('/', { replace: true })
+  }, [isValid, navigate])
 
-  if (matches.length === 0) return null
-
-  const [low, high] = parsed
+  if (!isValid) return null
 
   return (
     <div className="bpm-page page-enter">
@@ -33,7 +35,7 @@ export default function BpmRangePage() {
             </svg>
             All Genres
           </Link>
-          <h1 className="bpm-hero__title">{low}–{high} BPM</h1>
+          <h1 className="bpm-hero__title">{low}–{openEnded ? `${high}+` : high} BPM</h1>
           <p className="bpm-hero__subtitle">Genres that share this tempo range</p>
         </div>
       </div>
@@ -41,13 +43,17 @@ export default function BpmRangePage() {
       {/* Matching genres */}
       <section className="bpm-matches" aria-label="Genres in this BPM range">
         <div className="container">
-          <div className="bpm-matches__grid" role="list">
-            {matches.map((g) => (
-              <div key={g.id} role="listitem">
-                <BpmGenreBadge genre={g} />
-              </div>
-            ))}
-          </div>
+          {matches.length > 0 ? (
+            <div className="bpm-matches__grid" role="list">
+              {matches.map((g) => (
+                <div key={g.id} role="listitem">
+                  <BpmGenreBadge genre={g} />
+                </div>
+              ))}
+            </div>
+          ) : (
+            <p className="bpm-matches__empty">No genres catalogued in this tempo range yet.</p>
+          )}
         </div>
       </section>
     </div>

@@ -1,0 +1,2274 @@
+[
+ {
+  "id": "venda-pop",
+  "name": "Venda Pop"
+ },
+ {
+  "id": "video-game-music",
+  "name": "Video Game Music"
+ },
+ {
+  "id": "gamecore",
+  "name": "Gamecore"
+ },
+ {
+  "id": "rhythm-game",
+  "name": "Rhythm Game"
+ },
+ {
+  "id": "slow-game",
+  "name": "Slow Game"
+ },
+ {
+  "id": "vgm-remix",
+  "name": "VGM Remix"
+ },
+ {
+  "id": "viking-metal",
+  "name": "Viking Metal"
+ },
+ {
+  "id": "vocal-group",
+  "name": "Vocal Group"
+ },
+ {
+  "id": "boy-band",
+  "name": "Boy Band"
+ },
+ {
+  "id": "classic-girl-group",
+  "name": "Classic Girl Group"
+ },
+ {
+  "id": "girl-group",
+  "name": "Girl Group"
+ },
+ {
+  "id": "supergroup",
+  "name": "Supergroup"
+ },
+ {
+  "id": "vocal-harmony-group",
+  "name": "Vocal Harmony Group"
+ },
+ {
+  "id": "vocal-house",
+  "name": "Vocal House"
+ },
+ {
+  "id": "deep-vocal-house",
+  "name": "Deep Vocal House"
+ },
+ {
+  "id": "vocal-jazz",
+  "name": "Vocal Jazz"
+ },
+ {
+  "id": "contemporary-vocal-jazz",
+  "name": "Contemporary Vocal Jazz"
+ },
+ {
+  "id": "deep-vocal-jazz",
+  "name": "Deep Vocal Jazz"
+ },
+ {
+  "id": "vocal-standards",
+  "name": "Vocal Standards"
+ },
+ {
+  "id": "adult-standards",
+  "name": "Adult Standards"
+ },
+ {
+  "id": "deep-adult-standards",
+  "name": "Deep Adult Standards"
+ },
+ {
+  "id": "vocal-singing",
+  "name": "Vocal/Singing"
+ },
+ {
+  "id": "animal-singing",
+  "name": "Animal Singing"
+ },
+ {
+  "id": "sean-nos-singing",
+  "name": "Sean-Nos Singing"
+ },
+ {
+  "id": "singing-bowl",
+  "name": "Singing Bowl"
+ },
+ {
+  "id": "throat-singing",
+  "name": "Throat Singing"
+ },
+ {
+  "id": "wagnerian-singing",
+  "name": "Wagnerian Singing"
+ },
+ {
+  "id": "vocaloid",
+  "name": "Vocaloid"
+ },
+ {
+  "id": "vocaloid-metal",
+  "name": "Vocaloid Metal"
+ },
+ {
+  "id": "war-metal",
+  "name": "War Metal"
+ },
+ {
+  "id": "wave",
+  "name": "Wave"
+ },
+ {
+  "id": "5th-wave-emo",
+  "name": "5th Wave Emo"
+ },
+ {
+  "id": "crank-wave",
+  "name": "Crank Wave"
+ },
+ {
+  "id": "dark-wave",
+  "name": "Dark Wave"
+ },
+ {
+  "id": "grave-wave",
+  "name": "Grave Wave"
+ },
+ {
+  "id": "solo-wave",
+  "name": "Solo Wave"
+ },
+ {
+  "id": "wellness-relaxation",
+  "name": "Wellness/Relaxation"
+ },
+ {
+  "id": "healing",
+  "name": "Healing"
+ },
+ {
+  "id": "massage",
+  "name": "Massage"
+ },
+ {
+  "id": "pet-calming",
+  "name": "Pet Calming"
+ },
+ {
+  "id": "relaxative",
+  "name": "Relaxative"
+ },
+ {
+  "id": "spa",
+  "name": "Spa"
+ },
+ {
+  "id": "therapy",
+  "name": "Therapy"
+ },
+ {
+  "id": "yoga",
+  "name": "Yoga"
+ },
+ {
+  "id": "west-bengali",
+  "name": "West Bengali"
+ },
+ {
+  "id": "west-bengali-pop",
+  "name": "West Bengali Pop"
+ },
+ {
+  "id": "workout-music",
+  "name": "Workout Music"
+ },
+ {
+  "id": "hard-motivation",
+  "name": "Hard Motivation"
+ },
+ {
+  "id": "motivation",
+  "name": "Motivation"
+ },
+ {
+  "id": "pilates",
+  "name": "Pilates"
+ },
+ {
+  "id": "world-music",
+  "name": "World Music"
+ },
+ {
+  "id": "fourth-world",
+  "name": "Fourth World"
+ },
+ {
+  "id": "world",
+  "name": "World"
+ },
+ {
+  "id": "world-chill",
+  "name": "World Chill"
+ },
+ {
+  "id": "world-fusion",
+  "name": "World Fusion"
+ },
+ {
+  "id": "worship",
+  "name": "Worship"
+ },
+ {
+  "id": "adoracao",
+  "name": "Adoracao"
+ },
+ {
+  "id": "adoracion",
+  "name": "Adoracion"
+ },
+ {
+  "id": "adoracion-pentecostal",
+  "name": "Adoracion Pentecostal"
+ },
+ {
+  "id": "ambient-worship",
+  "name": "Ambient Worship"
+ },
+ {
+  "id": "anthem-worship",
+  "name": "Anthem Worship"
+ },
+ {
+  "id": "apostolic-worship",
+  "name": "Apostolic Worship"
+ },
+ {
+  "id": "dansk-lovsang",
+  "name": "Dansk Lovsang"
+ },
+ {
+  "id": "igbo-worship",
+  "name": "Igbo Worship"
+ },
+ {
+  "id": "jazz-worship",
+  "name": "Jazz Worship"
+ },
+ {
+  "id": "naija-worship",
+  "name": "Naija Worship"
+ },
+ {
+  "id": "norsk-lovsang",
+  "name": "Norsk Lovsang"
+ },
+ {
+  "id": "piano-worship",
+  "name": "Piano Worship"
+ },
+ {
+  "id": "pop-worship",
+  "name": "Pop Worship"
+ },
+ {
+  "id": "svensk-lovsang",
+  "name": "Svensk Lovsang"
+ },
+ {
+  "id": "world-worship",
+  "name": "World Worship"
+ },
+ {
+  "id": "yoruba-worship",
+  "name": "Yoruba Worship"
+ },
+ {
+  "id": "wrestling-theme",
+  "name": "Wrestling Theme"
+ },
+ {
+  "id": "wrestling",
+  "name": "Wrestling"
+ },
+ {
+  "id": "xhosa-south-african-hip-hop",
+  "name": "Xhosa (South African) Hip Hop"
+ },
+ {
+  "id": "xhosa-hip-hop",
+  "name": "Xhosa Hip Hop"
+ },
+ {
+  "id": "xhosa-south-african-other",
+  "name": "Xhosa (South African) Other"
+ },
+ {
+  "id": "xhosa",
+  "name": "Xhosa"
+ },
+ {
+  "id": "xitsonga-south-african-pop",
+  "name": "Xitsonga (South African) Pop"
+ },
+ {
+  "id": "xitsonga-pop",
+  "name": "Xitsonga Pop"
+ },
+ {
+  "id": "yacht-rock",
+  "name": "Yacht Rock"
+ },
+ {
+  "id": "yiddish",
+  "name": "Yiddish"
+ },
+ {
+  "id": "yiddish-folk",
+  "name": "Yiddish Folk"
+ },
+ {
+  "id": "zouglou",
+  "name": "Zouglou"
+ },
+ {
+  "id": "zouk",
+  "name": "Zouk"
+ },
+ {
+  "id": "aesthetic-rap",
+  "name": "Aesthetic Rap"
+ },
+ {
+  "id": "alabama-rap",
+  "name": "Alabama Rap"
+ },
+ {
+  "id": "alaska-hip-hop",
+  "name": "Alaska Hip Hop"
+ },
+ {
+  "id": "alberta-hip-hop",
+  "name": "Alberta Hip Hop"
+ },
+ {
+  "id": "alternative-hip-hop",
+  "name": "Alternative Hip Hop"
+ },
+ {
+  "id": "antilliaanse-rap",
+  "name": "Antilliaanse Rap"
+ },
+ {
+  "id": "arkansas-hip-hop",
+  "name": "Arkansas Hip Hop"
+ },
+ {
+  "id": "asian-american-hip-hop",
+  "name": "Asian American Hip Hop"
+ },
+ {
+  "id": "atl-hip-hop",
+  "name": "ATL Hip Hop"
+ },
+ {
+  "id": "atlantic-canada-hip-hop",
+  "name": "Atlantic Canada Hip Hop"
+ },
+ {
+  "id": "austin-hip-hop",
+  "name": "Austin Hip Hop"
+ },
+ {
+  "id": "balkan-hip-hop",
+  "name": "Balkan Hip Hop"
+ },
+ {
+  "id": "baltimore-hip-hop",
+  "name": "Baltimore Hip Hop"
+ },
+ {
+  "id": "baton-rouge-rap",
+  "name": "Baton Rouge Rap"
+ },
+ {
+  "id": "bay-area-hip-hop",
+  "name": "Bay Area Hip Hop"
+ },
+ {
+  "id": "bayerischer-rap",
+  "name": "Bayerischer Rap"
+ },
+ {
+  "id": "birmingham-hip-hop",
+  "name": "Birmingham Hip Hop"
+ },
+ {
+  "id": "boston-hip-hop",
+  "name": "Boston Hip Hop"
+ },
+ {
+  "id": "brisbane-hip-hop",
+  "name": "Brisbane Hip Hop"
+ },
+ {
+  "id": "brockton-hip-hop",
+  "name": "Brockton Hip Hop"
+ },
+ {
+  "id": "bronx-hip-hop",
+  "name": "Bronx Hip Hop"
+ },
+ {
+  "id": "buffalo-hip-hop",
+  "name": "Buffalo Hip Hop"
+ },
+ {
+  "id": "cali-rap",
+  "name": "Cali Rap"
+ },
+ {
+  "id": "central-asian-hip-hop",
+  "name": "Central Asian Hip Hop"
+ },
+ {
+  "id": "chicago-rap",
+  "name": "Chicago Rap"
+ },
+ {
+  "id": "chicano-rap",
+  "name": "Chicano Rap"
+ },
+ {
+  "id": "chip-hop",
+  "name": "Chip Hop"
+ },
+ {
+  "id": "cincinnati-rap",
+  "name": "Cincinnati Rap"
+ },
+ {
+  "id": "cologne-hip-hop",
+  "name": "Cologne Hip Hop"
+ },
+ {
+  "id": "deep-east-coast-hip-hop",
+  "name": "Deep East Coast Hip Hop"
+ },
+ {
+  "id": "denver-rap",
+  "name": "Denver Rap"
+ },
+ {
+  "id": "desi-hip-hop",
+  "name": "Desi Hip Hop"
+ },
+ {
+  "id": "detroit-hip-hop",
+  "name": "Detroit Hip Hop"
+ },
+ {
+  "id": "dfw-rap",
+  "name": "DFW Rap"
+ },
+ {
+  "id": "dirty-texas-rap",
+  "name": "Dirty Texas Rap"
+ },
+ {
+  "id": "dmv-rap",
+  "name": "DMV Rap"
+ },
+ {
+  "id": "drumless-hip-hop",
+  "name": "Drumless Hip Hop"
+ },
+ {
+  "id": "dungeon-rap",
+  "name": "Dungeon Rap"
+ },
+ {
+  "id": "east-coast-hip-hop",
+  "name": "East Coast Hip Hop"
+ },
+ {
+  "id": "flint-hip-hop",
+  "name": "Flint Hip Hop"
+ },
+ {
+  "id": "florida-rap",
+  "name": "Florida Rap"
+ },
+ {
+  "id": "goa-hip-hop",
+  "name": "Goa Hip Hop"
+ },
+ {
+  "id": "golden-age-hip-hop",
+  "name": "Golden Age Hip Hop"
+ },
+ {
+  "id": "gothenburg-hip-hop",
+  "name": "Gothenburg Hip Hop"
+ },
+ {
+  "id": "gulf-hip-hop",
+  "name": "Gulf Hip Hop"
+ },
+ {
+  "id": "hamburg-hip-hop",
+  "name": "Hamburg Hip Hop"
+ },
+ {
+  "id": "harlem-hip-hop",
+  "name": "Harlem Hip Hop"
+ },
+ {
+  "id": "hip-hop-galsen",
+  "name": "Hip Hop Galsen"
+ },
+ {
+  "id": "hip-hop-quebecois",
+  "name": "Hip Hop Quebecois"
+ },
+ {
+  "id": "hip-hop-reunionnais",
+  "name": "Hip Hop Reunionnais"
+ },
+ {
+  "id": "hip-hop-timur",
+  "name": "Hip Hop Timur"
+ },
+ {
+  "id": "hip-hop-tuga",
+  "name": "Hip Hop Tuga"
+ },
+ {
+  "id": "houston-rap",
+  "name": "Houston Rap"
+ },
+ {
+  "id": "idaho-hip-hop",
+  "name": "Idaho Hip Hop"
+ },
+ {
+  "id": "igbo-rap",
+  "name": "Igbo Rap"
+ },
+ {
+  "id": "indie-hip-hop",
+  "name": "Indie Hip Hop"
+ },
+ {
+  "id": "iowa-hip-hop",
+  "name": "Iowa Hip Hop"
+ },
+ {
+  "id": "kansas-city-hip-hop",
+  "name": "Kansas City Hip Hop"
+ },
+ {
+  "id": "kansas-hip-hop",
+  "name": "Kansas Hip Hop"
+ },
+ {
+  "id": "kasi-rap",
+  "name": "Kasi Rap"
+ },
+ {
+  "id": "kentucky-hip-hop",
+  "name": "Kentucky Hip Hop"
+ },
+ {
+  "id": "lapland-hip-hop",
+  "name": "Lapland Hip Hop"
+ },
+ {
+  "id": "latin-hip-hop",
+  "name": "Latin Hip Hop"
+ },
+ {
+  "id": "lgbtq-hip-hop",
+  "name": "LGBTQ+ Hip Hop"
+ },
+ {
+  "id": "london-rap",
+  "name": "London Rap"
+ },
+ {
+  "id": "maine-hip-hop",
+  "name": "Maine Hip Hop"
+ },
+ {
+  "id": "malay-rap",
+  "name": "Malay Rap"
+ },
+ {
+  "id": "manchester-hip-hop",
+  "name": "Manchester Hip Hop"
+ },
+ {
+  "id": "melbourne-hip-hop",
+  "name": "Melbourne Hip Hop"
+ },
+ {
+  "id": "memphis-hip-hop",
+  "name": "Memphis Hip Hop"
+ },
+ {
+  "id": "miami-hip-hop",
+  "name": "Miami Hip Hop"
+ },
+ {
+  "id": "middle-east-hip-hop",
+  "name": "Middle East Hip Hop"
+ },
+ {
+  "id": "milwaukee-hip-hop",
+  "name": "Milwaukee Hip Hop"
+ },
+ {
+  "id": "minnesota-hip-hop",
+  "name": "Minnesota Hip Hop"
+ },
+ {
+  "id": "mississippi-hip-hop",
+  "name": "Mississippi Hip Hop"
+ },
+ {
+  "id": "nashville-hip-hop",
+  "name": "Nashville Hip Hop"
+ },
+ {
+  "id": "native-american-hip-hop",
+  "name": "Native American Hip Hop"
+ },
+ {
+  "id": "new-jersey-rap",
+  "name": "New Jersey Rap"
+ },
+ {
+  "id": "new-orleans-rap",
+  "name": "New Orleans Rap"
+ },
+ {
+  "id": "nordnorsk-rap",
+  "name": "Nordnorsk Rap"
+ },
+ {
+  "id": "norrlandsk-hip-hop",
+  "name": "Norrlandsk Hip Hop"
+ },
+ {
+  "id": "north-carolina-hip-hop",
+  "name": "North Carolina Hip Hop"
+ },
+ {
+  "id": "nottingham-hip-hop",
+  "name": "Nottingham Hip Hop"
+ },
+ {
+  "id": "nyc-rap",
+  "name": "NYC Rap"
+ },
+ {
+  "id": "oakland-hip-hop",
+  "name": "Oakland Hip Hop"
+ },
+ {
+  "id": "oc-rap",
+  "name": "OC Rap"
+ },
+ {
+  "id": "ohio-hip-hop",
+  "name": "Ohio Hip Hop"
+ },
+ {
+  "id": "old-school-atlanta-hip-hop",
+  "name": "Old School Atlanta Hip Hop"
+ },
+ {
+  "id": "ottawa-rap",
+  "name": "Ottawa Rap"
+ },
+ {
+  "id": "perth-hip-hop",
+  "name": "Perth Hip Hop"
+ },
+ {
+  "id": "philly-rap",
+  "name": "Philly Rap"
+ },
+ {
+  "id": "pittsburgh-rap",
+  "name": "Pittsburgh Rap"
+ },
+ {
+  "id": "portland-hip-hop",
+  "name": "Portland Hip Hop"
+ },
+ {
+  "id": "queens-hip-hop",
+  "name": "Queens Hip Hop"
+ },
+ {
+  "id": "rap-abc-paulista",
+  "name": "Rap ABC Paulista"
+ },
+ {
+  "id": "rap-alagoano",
+  "name": "Rap Alagoano"
+ },
+ {
+  "id": "rap-algerien",
+  "name": "Rap Algerien"
+ },
+ {
+  "id": "rap-antillais",
+  "name": "Rap Antillais"
+ },
+ {
+  "id": "rap-baiano",
+  "name": "Rap Baiano"
+ },
+ {
+  "id": "rap-baixada-fluminense",
+  "name": "Rap Baixada Fluminense"
+ },
+ {
+  "id": "rap-belge",
+  "name": "Rap Belge"
+ },
+ {
+  "id": "rap-boricua",
+  "name": "Rap Boricua"
+ },
+ {
+  "id": "rap-canario",
+  "name": "Rap Canario"
+ },
+ {
+  "id": "rap-capixaba",
+  "name": "Rap Capixaba"
+ },
+ {
+  "id": "rap-catala",
+  "name": "Rap Catala"
+ },
+ {
+  "id": "rap-catarinense",
+  "name": "Rap Catarinense"
+ },
+ {
+  "id": "rap-cearense",
+  "name": "Rap Cearense"
+ },
+ {
+  "id": "rap-chileno",
+  "name": "Rap Chileno"
+ },
+ {
+  "id": "rap-congolais",
+  "name": "Rap Congolais"
+ },
+ {
+  "id": "rap-criolo",
+  "name": "Rap Criolo"
+ },
+ {
+  "id": "rap-df",
+  "name": "Rap DF"
+ },
+ {
+  "id": "rap-ecuatoriano",
+  "name": "Rap Ecuatoriano"
+ },
+ {
+  "id": "rap-espanol",
+  "name": "Rap Espanol"
+ },
+ {
+  "id": "rap-euskera",
+  "name": "Rap Euskera"
+ },
+ {
+  "id": "old-school-rap-francais",
+  "name": "Old School Rap Francais"
+ },
+ {
+  "id": "maga-rap",
+  "name": "MAGA Rap"
+ },
+ {
+  "id": "military-rap",
+  "name": "Military Rap"
+ },
+ {
+  "id": "narco-rap",
+  "name": "Narco Rap"
+ },
+ {
+  "id": "old-school-hip-hop",
+  "name": "Old School Hip Hop"
+ },
+ {
+  "id": "outer-hip-hop",
+  "name": "Outer Hip Hop"
+ },
+ {
+  "id": "proto-rap",
+  "name": "Proto-Rap"
+ },
+ {
+  "id": "psychedelic-hip-hop",
+  "name": "Psychedelic Hip Hop"
+ },
+ {
+  "id": "rap",
+  "name": "Rap"
+ },
+ {
+  "id": "rap-calme",
+  "name": "Rap Calme"
+ },
+ {
+  "id": "rap-chretien",
+  "name": "Rap Chretien"
+ },
+ {
+  "id": "rap-conciencia",
+  "name": "Rap Conciencia"
+ },
+ {
+  "id": "rap-conscient",
+  "name": "Rap Conscient"
+ },
+ {
+  "id": "rap-cristao",
+  "name": "Rap Cristao"
+ },
+ {
+  "id": "rap-cristiano",
+  "name": "Rap Cristiano"
+ },
+ {
+  "id": "rap-feminino-chileno",
+  "name": "Rap Feminino Chileno"
+ },
+ {
+  "id": "rap-feminino-nacional",
+  "name": "Rap Feminino Nacional"
+ },
+ {
+  "id": "rap-francais",
+  "name": "Rap Francais"
+ },
+ {
+  "id": "rap-francais-nouvelle-vague",
+  "name": "Rap Francais Nouvelle Vague"
+ },
+ {
+  "id": "rap-gabonais",
+  "name": "Rap Gabonais"
+ },
+ {
+  "id": "rap-galego",
+  "name": "Rap Galego"
+ },
+ {
+  "id": "rap-gaucho",
+  "name": "Rap Gaucho"
+ },
+ {
+  "id": "rap-genovese",
+  "name": "Rap Genovese"
+ },
+ {
+  "id": "rap-guarulhense",
+  "name": "Rap Guarulhense"
+ },
+ {
+  "id": "rap-guineen",
+  "name": "Rap Guineen"
+ },
+ {
+  "id": "rap-inde",
+  "name": "Rap Inde"
+ },
+ {
+  "id": "rap-kreyol",
+  "name": "Rap Kreyol"
+ },
+ {
+  "id": "rap-latina",
+  "name": "Rap Latina"
+ },
+ {
+  "id": "rap-liegeois",
+  "name": "Rap Liegeois"
+ },
+ {
+  "id": "rap-lyonnais",
+  "name": "Rap Lyonnais"
+ },
+ {
+  "id": "rap-malien",
+  "name": "Rap Malien"
+ },
+ {
+  "id": "rap-maroc",
+  "name": "Rap Maroc"
+ },
+ {
+  "id": "rap-marseille",
+  "name": "Rap Marseille"
+ },
+ {
+  "id": "rap-mineiro",
+  "name": "Rap Mineiro"
+ },
+ {
+  "id": "rap-mocambicana",
+  "name": "Rap Mocambicana"
+ },
+ {
+  "id": "rap-moldovenesc",
+  "name": "Rap Moldovenesc"
+ },
+ {
+  "id": "rap-montrealais",
+  "name": "Rap Montrealais"
+ },
+ {
+  "id": "rap-napoletano",
+  "name": "Rap Napoletano"
+ },
+ {
+  "id": "rap-nica",
+  "name": "Rap Nica"
+ },
+ {
+  "id": "rap-nortista",
+  "name": "Rap Nortista"
+ },
+ {
+  "id": "rap-paraense",
+  "name": "Rap Paraense"
+ },
+ {
+  "id": "rap-paraguayo",
+  "name": "Rap Paraguayo"
+ },
+ {
+  "id": "rap-paranaense",
+  "name": "Rap Paranaense"
+ },
+ {
+  "id": "rap-pernambucano",
+  "name": "Rap Pernambucano"
+ },
+ {
+  "id": "rap-portuense",
+  "name": "Rap Portuense"
+ },
+ {
+  "id": "rap-potiguar",
+  "name": "Rap Potiguar"
+ },
+ {
+  "id": "rap-regio",
+  "name": "Rap Regio"
+ },
+ {
+  "id": "rap-salvadoreno",
+  "name": "Rap Salvadoreno"
+ },
+ {
+  "id": "rap-sardegna",
+  "name": "Rap Sardegna"
+ },
+ {
+  "id": "rap-sergipano",
+  "name": "Rap Sergipano"
+ },
+ {
+  "id": "rap-siciliano",
+  "name": "Rap Siciliano"
+ },
+ {
+  "id": "rap-sureno-chileno",
+  "name": "Rap Sureno Chileno"
+ },
+ {
+  "id": "rap-tico",
+  "name": "Rap Tico"
+ },
+ {
+  "id": "rap-toscana",
+  "name": "Rap Toscana"
+ },
+ {
+  "id": "rap-tuga-underground",
+  "name": "Rap Tuga Underground"
+ },
+ {
+  "id": "rap-tunisien",
+  "name": "Rap Tunisien"
+ },
+ {
+  "id": "rap-underground-argentino",
+  "name": "Rap Underground Argentino"
+ },
+ {
+  "id": "rap-underground-espanol",
+  "name": "Rap Underground Espanol"
+ },
+ {
+  "id": "rap-uruguayo",
+  "name": "Rap Uruguayo"
+ },
+ {
+  "id": "rhode-island-rap",
+  "name": "Rhode Island Rap"
+ },
+ {
+  "id": "sacramento-hip-hop",
+  "name": "Sacramento Hip Hop"
+ },
+ {
+  "id": "san-antonio-rap",
+  "name": "San Antonio Rap"
+ },
+ {
+  "id": "san-diego-rap",
+  "name": "San Diego Rap"
+ },
+ {
+  "id": "schweizer-rap",
+  "name": "Schweizer Rap"
+ },
+ {
+  "id": "scouse-rap",
+  "name": "Scouse Rap"
+ },
+ {
+  "id": "seattle-hip-hop",
+  "name": "Seattle Hip Hop"
+ },
+ {
+  "id": "south-carolina-hip-hop",
+  "name": "South Carolina Hip Hop"
+ },
+ {
+  "id": "st-louis-rap",
+  "name": "St Louis Rap"
+ },
+ {
+  "id": "tamaulipas-rap",
+  "name": "Tamaulipas Rap"
+ },
+ {
+  "id": "tennessee-hip-hop",
+  "name": "Tennessee Hip Hop"
+ },
+ {
+  "id": "texas-latin-rap",
+  "name": "Texas Latin Rap"
+ },
+ {
+  "id": "toronto-rap",
+  "name": "Toronto Rap"
+ },
+ {
+  "id": "rap-geek",
+  "name": "Rap Geek"
+ },
+ {
+  "id": "rap-maromba",
+  "name": "Rap Maromba"
+ },
+ {
+  "id": "rap-motywacja",
+  "name": "Rap Motywacja"
+ },
+ {
+  "id": "rap-nacional-antigo",
+  "name": "Rap Nacional Antigo"
+ },
+ {
+  "id": "rap-politico",
+  "name": "Rap Politico"
+ },
+ {
+  "id": "rap-uliczny",
+  "name": "Rap Uliczny"
+ },
+ {
+  "id": "scam-rap",
+  "name": "Scam Rap"
+ },
+ {
+  "id": "smutny-rap",
+  "name": "Smutny Rap"
+ },
+ {
+  "id": "upstate-ny-rap",
+  "name": "Upstate NY Rap"
+ },
+ {
+  "id": "urdu-hip-hop",
+  "name": "Urdu Hip Hop"
+ },
+ {
+  "id": "viral-rap",
+  "name": "Viral Rap"
+ },
+ {
+  "id": "virginia-hip-hop",
+  "name": "Virginia Hip Hop"
+ },
+ {
+  "id": "vlaamse-rap",
+  "name": "Vlaamse Rap"
+ },
+ {
+  "id": "west-coast-rap",
+  "name": "West Coast Rap"
+ },
+ {
+  "id": "west-vlaamse-hip-hop",
+  "name": "West-Vlaamse Hip Hop"
+ },
+ {
+  "id": "winnipeg-hip-hop",
+  "name": "Winnipeg Hip Hop"
+ },
+ {
+  "id": "zim-hip-hop",
+  "name": "Zim Hip Hop"
+ },
+ {
+  "id": "african-metal",
+  "name": "African Metal"
+ },
+ {
+  "id": "alabama-metal",
+  "name": "Alabama Metal"
+ },
+ {
+  "id": "arkansas-metal",
+  "name": "Arkansas Metal"
+ },
+ {
+  "id": "atlanta-metal",
+  "name": "Atlanta Metal"
+ },
+ {
+  "id": "austin-metal",
+  "name": "Austin Metal"
+ },
+ {
+  "id": "belfast-metal",
+  "name": "Belfast Metal"
+ },
+ {
+  "id": "birmingham-metal",
+  "name": "Birmingham Metal"
+ },
+ {
+  "id": "boston-metal",
+  "name": "Boston Metal"
+ },
+ {
+  "id": "buffalo-ny-metal",
+  "name": "Buffalo NY Metal"
+ },
+ {
+  "id": "caribbean-metal",
+  "name": "Caribbean Metal"
+ },
+ {
+  "id": "central-american-metal",
+  "name": "Central American Metal"
+ },
+ {
+  "id": "cleveland-metal",
+  "name": "Cleveland Metal"
+ },
+ {
+  "id": "comic-metal",
+  "name": "Comic Metal"
+ },
+ {
+  "id": "cyber-metal",
+  "name": "Cyber Metal"
+ },
+ {
+  "id": "denver-metal",
+  "name": "Denver Metal"
+ },
+ {
+  "id": "dub-metal",
+  "name": "Dub Metal"
+ },
+ {
+  "id": "edinburgh-metal",
+  "name": "Edinburgh Metal"
+ },
+ {
+  "id": "euskal-metal",
+  "name": "Euskal Metal"
+ },
+ {
+  "id": "fantasy-metal",
+  "name": "Fantasy Metal"
+ },
+ {
+  "id": "gothenburg-metal",
+  "name": "Gothenburg Metal"
+ },
+ {
+  "id": "jazz-metal",
+  "name": "Jazz Metal"
+ },
+ {
+  "id": "kawaii-metal",
+  "name": "Kawaii Metal"
+ },
+ {
+  "id": "kentucky-metal",
+  "name": "Kentucky Metal"
+ },
+ {
+  "id": "lapland-metal",
+  "name": "Lapland Metal"
+ },
+ {
+  "id": "louisiana-metal",
+  "name": "Louisiana Metal"
+ },
+ {
+  "id": "lovecraftian-metal",
+  "name": "Lovecraftian Metal"
+ },
+ {
+  "id": "mainland-se-asia-metal",
+  "name": "Mainland SE Asia Metal"
+ },
+ {
+  "id": "melodic-metal",
+  "name": "Melodic Metal"
+ },
+ {
+  "id": "metal-baiano",
+  "name": "Metal Baiano"
+ },
+ {
+  "id": "metal-balear",
+  "name": "Metal Balear"
+ },
+ {
+  "id": "metal-catala",
+  "name": "Metal Català"
+ },
+ {
+  "id": "metal-catarinense",
+  "name": "Metal Catarinense"
+ },
+ {
+  "id": "metal-cearense",
+  "name": "Metal Cearense"
+ },
+ {
+  "id": "metal-cover",
+  "name": "Metal Cover"
+ },
+ {
+  "id": "metal-cristao",
+  "name": "Metal Cristão"
+ },
+ {
+  "id": "metal-ecuatoriano",
+  "name": "Metal Ecuatoriano"
+ },
+ {
+  "id": "metal-galego",
+  "name": "Metal Galego"
+ },
+ {
+  "id": "metal-gaucho",
+  "name": "Metal Gaúcho"
+ },
+ {
+  "id": "metal-gotico",
+  "name": "Metal Gótico"
+ },
+ {
+  "id": "metal-mineiro",
+  "name": "Metal Mineiro"
+ },
+ {
+  "id": "metal-noir-quebecois",
+  "name": "Metal Noir Québécois"
+ },
+ {
+  "id": "metal-nortista",
+  "name": "Metal Nortista"
+ },
+ {
+  "id": "metal-paraguayo",
+  "name": "Metal Paraguayo"
+ },
+ {
+  "id": "metal-paranaense",
+  "name": "Metal Paranaense"
+ },
+ {
+  "id": "metal-pernambucano",
+  "name": "Metal Pernambucano"
+ },
+ {
+  "id": "metal-piauiense",
+  "name": "Metal Piauiense"
+ },
+ {
+  "id": "metal-salvadoreno",
+  "name": "Metal Salvadoreño"
+ },
+ {
+  "id": "metal-tico",
+  "name": "Metal Tico"
+ },
+ {
+  "id": "metal-uruguayo",
+  "name": "Metal Uruguayo"
+ },
+ {
+  "id": "miami-metal",
+  "name": "Miami Metal"
+ },
+ {
+  "id": "minneapolis-metal",
+  "name": "Minneapolis Metal"
+ },
+ {
+  "id": "minnesota-metal",
+  "name": "Minnesota Metal"
+ },
+ {
+  "id": "montana-metal",
+  "name": "Montana Metal"
+ },
+ {
+  "id": "native-american-metal",
+  "name": "Native American Metal"
+ },
+ {
+  "id": "neo-metal",
+  "name": "Neo Metal"
+ },
+ {
+  "id": "neo-trad-metal",
+  "name": "Neo-Trad Metal"
+ },
+ {
+  "id": "new-england-metal",
+  "name": "New England Metal"
+ },
+ {
+  "id": "north-carolina-metal",
+  "name": "North Carolina Metal"
+ },
+ {
+  "id": "nyc-metal",
+  "name": "NYC Metal"
+ },
+ {
+  "id": "opera-metal",
+  "name": "Opera Metal"
+ },
+ {
+  "id": "oriental-metal",
+  "name": "Oriental Metal"
+ },
+ {
+  "id": "oulu-metal",
+  "name": "Oulu Metal"
+ },
+ {
+  "id": "pittsburgh-metal",
+  "name": "Pittsburgh Metal"
+ },
+ {
+  "id": "portland-metal",
+  "name": "Portland Metal"
+ },
+ {
+  "id": "post-metal",
+  "name": "Post-Metal"
+ },
+ {
+  "id": "proto-metal",
+  "name": "Proto-Metal"
+ },
+ {
+  "id": "quebec-metal",
+  "name": "Quebec Metal"
+ },
+ {
+  "id": "retro-metal",
+  "name": "Retro Metal"
+ },
+ {
+  "id": "saxony-metal",
+  "name": "Saxony Metal"
+ },
+ {
+  "id": "sci-fi-metal",
+  "name": "Sci-Fi Metal"
+ },
+ {
+  "id": "seattle-metal",
+  "name": "Seattle Metal"
+ },
+ {
+  "id": "slavic-metal",
+  "name": "Slavic Metal"
+ },
+ {
+  "id": "south-asian-metal",
+  "name": "South Asian Metal"
+ },
+ {
+  "id": "south-carolina-metal",
+  "name": "South Carolina Metal"
+ },
+ {
+  "id": "southern-metal",
+  "name": "Southern Metal"
+ },
+ {
+  "id": "tennessee-metal",
+  "name": "Tennessee Metal"
+ },
+ {
+  "id": "texas-metal",
+  "name": "Texas Metal"
+ },
+ {
+  "id": "tolkien-metal",
+  "name": "Tolkien Metal"
+ },
+ {
+  "id": "utah-metal",
+  "name": "Utah Metal"
+ },
+ {
+  "id": "vancouver-metal",
+  "name": "Vancouver Metal"
+ },
+ {
+  "id": "virginia-metal",
+  "name": "Virginia Metal"
+ },
+ {
+  "id": "west-virginia-metal",
+  "name": "West Virginia Metal"
+ },
+ {
+  "id": "western-ny-metal",
+  "name": "Western NY Metal"
+ },
+ {
+  "id": "wisconsin-metal",
+  "name": "Wisconsin Metal"
+ },
+ {
+  "id": "amharic-pop",
+  "name": "Amharic Pop"
+ },
+ {
+  "id": "balochi-pop",
+  "name": "Balochi Pop"
+ },
+ {
+  "id": "banjara-pop",
+  "name": "Banjara Pop"
+ },
+ {
+  "id": "chakma-pop",
+  "name": "Chakma Pop"
+ },
+ {
+  "id": "chasidic-pop",
+  "name": "Chasidic Pop"
+ },
+ {
+  "id": "classic-indo-pop",
+  "name": "Classic Indo Pop"
+ },
+ {
+  "id": "desi-pop",
+  "name": "Desi Pop"
+ },
+ {
+  "id": "gaddiyali-pop",
+  "name": "Gaddiyali Pop"
+ },
+ {
+  "id": "hausa-pop",
+  "name": "Hausa Pop"
+ },
+ {
+  "id": "hazaragi-pop",
+  "name": "Hazaragi Pop"
+ },
+ {
+  "id": "hmong-pop",
+  "name": "Hmong Pop"
+ },
+ {
+  "id": "hokkien-pop",
+  "name": "Hokkien Pop"
+ },
+ {
+  "id": "igbo-pop",
+  "name": "Igbo Pop"
+ },
+ {
+  "id": "kamba-pop",
+  "name": "Kamba Pop"
+ },
+ {
+  "id": "karadeniz-pop",
+  "name": "Karadeniz Pop"
+ },
+ {
+  "id": "karen-pop",
+  "name": "Karen Pop"
+ },
+ {
+  "id": "khandeshi-pop",
+  "name": "Khandeshi Pop"
+ },
+ {
+  "id": "kikuyu-pop",
+  "name": "Kikuyu Pop"
+ },
+ {
+  "id": "kumaoni-pop",
+  "name": "Kumaoni Pop"
+ },
+ {
+  "id": "la-pop",
+  "name": "LA Pop"
+ },
+ {
+  "id": "ladakhi-pop",
+  "name": "Ladakhi Pop"
+ },
+ {
+  "id": "macau-pop",
+  "name": "Macau Pop"
+ },
+ {
+  "id": "mande-pop",
+  "name": "Mande Pop"
+ },
+ {
+  "id": "mising-pop",
+  "name": "Mising Pop"
+ },
+ {
+  "id": "moldovan-pop",
+  "name": "Moldovan Pop"
+ },
+ {
+  "id": "nyc-pop",
+  "name": "NYC Pop"
+ },
+ {
+  "id": "oromo-pop",
+  "name": "Oromo Pop"
+ },
+ {
+  "id": "pahadi-pop",
+  "name": "Pahadi Pop"
+ },
+ {
+  "id": "pashto-pop",
+  "name": "Pashto Pop"
+ },
+ {
+  "id": "pop-argentino",
+  "name": "Pop Argentino"
+ },
+ {
+  "id": "pop-catracho",
+  "name": "Pop Catracho"
+ },
+ {
+  "id": "pop-chileno",
+  "name": "Pop Chileno"
+ },
+ {
+  "id": "pop-costarricense",
+  "name": "Pop Costarricense"
+ },
+ {
+  "id": "pop-cristiano",
+  "name": "Pop Cristiano"
+ },
+ {
+  "id": "pop-lgbtq-brasileira",
+  "name": "Pop LGBTQ+ Brasileira"
+ },
+ {
+  "id": "pop-nacional",
+  "name": "Pop Nacional"
+ },
+ {
+  "id": "pop-nacional-antigas",
+  "name": "Pop Nacional Antigas"
+ },
+ {
+  "id": "pop-paraguayo",
+  "name": "Pop Paraguayo"
+ },
+ {
+  "id": "pop-peruano",
+  "name": "Pop Peruano"
+ },
+ {
+  "id": "pop-quebecois",
+  "name": "Pop Quebecois"
+ },
+ {
+  "id": "pop-teen-brasileiro",
+  "name": "Pop Teen Brasileiro"
+ },
+ {
+  "id": "pop-urbaine",
+  "name": "Pop Urbaine"
+ },
+ {
+  "id": "pop-venezolano",
+  "name": "Pop Venezolano"
+ },
+ {
+  "id": "purulia-pop",
+  "name": "Purulia Pop"
+ },
+ {
+  "id": "reunion-pop",
+  "name": "Reunion Pop"
+ },
+ {
+  "id": "alternative-pop",
+  "name": "Alternative Pop"
+ },
+ {
+  "id": "antiviral-pop",
+  "name": "Antiviral Pop"
+ },
+ {
+  "id": "bow-pop",
+  "name": "Bow Pop"
+ },
+ {
+  "id": "boy-pop",
+  "name": "Boy Pop"
+ },
+ {
+  "id": "brill-building-pop",
+  "name": "Brill Building Pop"
+ },
+ {
+  "id": "channel-pop",
+  "name": "Channel Pop"
+ },
+ {
+  "id": "chill-pop",
+  "name": "Chill Pop"
+ },
+ {
+  "id": "collage-pop",
+  "name": "Collage Pop"
+ },
+ {
+  "id": "gauze-pop",
+  "name": "Gauze Pop"
+ },
+ {
+  "id": "hypnagogic-pop",
+  "name": "Hypnagogic Pop"
+ },
+ {
+  "id": "joseon-pop",
+  "name": "Joseon Pop"
+ },
+ {
+  "id": "math-pop",
+  "name": "Math Pop"
+ },
+ {
+  "id": "metropopolis",
+  "name": "Metropopolis"
+ },
+ {
+  "id": "modern-alternative-pop",
+  "name": "Modern Alternative Pop"
+ },
+ {
+  "id": "modern-power-pop",
+  "name": "Modern Power Pop"
+ },
+ {
+  "id": "pop-r-n-b",
+  "name": "Pop R&B"
+ },
+ {
+  "id": "post-teen-pop",
+  "name": "Post-Teen Pop"
+ },
+ {
+  "id": "power-pop",
+  "name": "Power Pop"
+ },
+ {
+  "id": "shimmer-pop",
+  "name": "Shimmer Pop"
+ },
+ {
+  "id": "shiver-pop",
+  "name": "Shiver Pop"
+ },
+ {
+  "id": "social-media-pop",
+  "name": "Social Media Pop"
+ },
+ {
+  "id": "soda-pop",
+  "name": "Soda Pop"
+ },
+ {
+  "id": "sorani-pop",
+  "name": "Sorani Pop"
+ },
+ {
+  "id": "space-age-pop",
+  "name": "Space Age Pop"
+ },
+ {
+  "id": "stomp-pop",
+  "name": "Stomp Pop"
+ },
+ {
+  "id": "swamp-pop",
+  "name": "Swamp Pop"
+ },
+ {
+  "id": "tigrigna-pop",
+  "name": "Tigrigna Pop"
+ },
+ {
+  "id": "twee-pop",
+  "name": "Twee Pop"
+ },
+ {
+  "id": "underground-power-pop",
+  "name": "Underground Power Pop"
+ },
+ {
+  "id": "vapor-pop",
+  "name": "Vapor Pop"
+ },
+ {
+  "id": "viral-pop",
+  "name": "Viral Pop"
+ },
+ {
+  "id": "viral-pop-brasileiro",
+  "name": "Viral Pop Brasileiro"
+ },
+ {
+  "id": "yakut-pop",
+  "name": "Yakut Pop"
+ },
+ {
+  "id": "zomi-pop",
+  "name": "Zomi Pop"
+ },
+ {
+  "id": "alandsk-musik",
+  "name": "Alandsk Musik"
+ },
+ {
+  "id": "barnemusikk",
+  "name": "Barnemusikk"
+ },
+ {
+  "id": "barnmusik",
+  "name": "Barnmusik"
+ },
+ {
+  "id": "blasmusik",
+  "name": "Blasmusik"
+ },
+ {
+  "id": "cimbalova-muzika",
+  "name": "Cimbalova Muzika"
+ },
+ {
+  "id": "comedie-musicale",
+  "name": "Comedie Musicale"
+ },
+ {
+  "id": "euskal-musica",
+  "name": "Euskal Musica"
+ },
+ {
+  "id": "finlandssvenska-musik",
+  "name": "Finlandssvenska Musik"
+ },
+ {
+  "id": "folkmusik",
+  "name": "Folkmusik"
+ },
+ {
+  "id": "friese-muziek",
+  "name": "Friese Muziek"
+ },
+ {
+  "id": "gotlandsk-musik",
+  "name": "Gotlandsk Musik"
+ },
+ {
+  "id": "grunneger-muziek",
+  "name": "Grunneger Muziek"
+ },
+ {
+  "id": "guggenmusik",
+  "name": "Guggenmusik"
+ },
+ {
+  "id": "izvorna-muzika",
+  "name": "Izvorna Muzika"
+ },
+ {
+  "id": "krajiska-muzika",
+  "name": "Krajiska Muzika"
+ },
+ {
+  "id": "magyar-musicalek",
+  "name": "Magyar Musicalek"
+ },
+ {
+  "id": "marsmuziek",
+  "name": "Marsmuziek"
+ },
+ {
+  "id": "musica-acoriana",
+  "name": "Musica Acoriana"
+ },
+ {
+  "id": "musica-afroperuana",
+  "name": "Musica Afroperuana"
+ },
+ {
+  "id": "musica-aguascalentense",
+  "name": "Musica Aguascalentense"
+ },
+ {
+  "id": "musica-alagoana",
+  "name": "Musica Alagoana"
+ },
+ {
+  "id": "musica-amapaense",
+  "name": "Musica Amapaense"
+ },
+ {
+  "id": "musica-andina",
+  "name": "Musica Andina"
+ },
+ {
+  "id": "musica-andina-chilena",
+  "name": "Musica Andina Chilena"
+ },
+ {
+  "id": "musica-andorra",
+  "name": "Musica Andorra"
+ },
+ {
+  "id": "musica-antigua",
+  "name": "Musica Antigua"
+ },
+ {
+  "id": "musica-aragonesa",
+  "name": "Musica Aragonesa"
+ },
+ {
+  "id": "musica-ayacuchana",
+  "name": "Musica Ayacuchana"
+ },
+ {
+  "id": "musica-baiana",
+  "name": "Musica Baiana"
+ },
+ {
+  "id": "musica-bajacaliforniana",
+  "name": "Musica Bajacaliforniana"
+ },
+ {
+  "id": "musica-bautista",
+  "name": "Musica Bautista"
+ },
+ {
+  "id": "musica-blumenauense",
+  "name": "Musica Blumenauense"
+ },
+ {
+  "id": "musica-brasiliense",
+  "name": "Musica Brasiliense"
+ },
+ {
+  "id": "musica-cabo-verdiana",
+  "name": "Musica Cabo-Verdiana"
+ },
+ {
+  "id": "musica-calabrese",
+  "name": "Musica Calabrese"
+ },
+ {
+  "id": "musica-campechana",
+  "name": "Musica Campechana"
+ },
+ {
+  "id": "musica-campineira",
+  "name": "Musica Campineira"
+ },
+ {
+  "id": "musica-campista",
+  "name": "Musica Campista"
+ },
+ {
+  "id": "musica-canaria",
+  "name": "Musica Canaria"
+ },
+ {
+  "id": "musica-capixaba",
+  "name": "Musica Capixaba"
+ },
+ {
+  "id": "musica-caririense",
+  "name": "Musica Caririense"
+ },
+ {
+  "id": "musica-catalana",
+  "name": "Musica Catalana"
+ },
+ {
+  "id": "musica-catarinense",
+  "name": "Musica Catarinense"
+ },
+ {
+  "id": "musica-cearense",
+  "name": "Musica Cearense"
+ },
+ {
+  "id": "musica-chiapaneca",
+  "name": "Musica Chiapaneca"
+ },
+ {
+  "id": "musica-chihuahuense",
+  "name": "Musica Chihuahuense"
+ },
+ {
+  "id": "musica-coahuilense",
+  "name": "Musica Coahuilense"
+ },
+ {
+  "id": "musica-colimense",
+  "name": "Musica Colimense"
+ },
+ {
+  "id": "musica-costarricense",
+  "name": "Musica Costarricense"
+ },
+ {
+  "id": "musica-costena",
+  "name": "Musica Costena"
+ },
+ {
+  "id": "musica-criolla",
+  "name": "Musica Criolla"
+ },
+ {
+  "id": "musica-crista-reformada",
+  "name": "Musica Crista Reformada"
+ },
+ {
+  "id": "musica-cristiana-guatemalteca",
+  "name": "Musica Cristiana Guatemalteca"
+ },
+ {
+  "id": "musica-de-fondo",
+  "name": "Musica de Fondo"
+ },
+ {
+  "id": "musica-de-intervencao",
+  "name": "Musica de Intervencao"
+ },
+ {
+  "id": "musica-eletronica-brasileira",
+  "name": "Musica Eletronica Brasileira"
+ },
+ {
+  "id": "musica-etnica",
+  "name": "Musica Etnica"
+ },
+ {
+  "id": "musica-feirense",
+  "name": "Musica Feirense"
+ },
+ {
+  "id": "musica-folk-asturiana",
+  "name": "Musica Folk Asturiana"
+ },
+ {
+  "id": "musica-gaucha",
+  "name": "Musica Gaucha"
+ },
+ {
+  "id": "musica-gaucha-tradicionalista",
+  "name": "Musica Gaucha Tradicionalista"
+ },
+ {
+  "id": "musica-goiana",
+  "name": "Musica Goiana"
+ },
+ {
+  "id": "musica-guerrerense",
+  "name": "Musica Guerrerense"
+ },
+ {
+  "id": "musica-guineense",
+  "name": "Musica Guineense"
+ },
+ {
+  "id": "musica-hondurena",
+  "name": "Musica Hondurena"
+ },
+ {
+  "id": "musica-indigena-brasileira",
+  "name": "Música Indígena Brasileira"
+ },
+ {
+  "id": "musica-istmena",
+  "name": "Música Istmeña"
+ },
+ {
+  "id": "musica-jalisciense",
+  "name": "Música Jalisciense"
+ },
+ {
+  "id": "musica-jibara",
+  "name": "Música Jíbara"
+ },
+ {
+  "id": "musica-juiz-forana",
+  "name": "Música Juiz-forana"
+ },
+ {
+  "id": "musica-llanera",
+  "name": "Música Llanera"
+ },
+ {
+  "id": "musica-lombarda",
+  "name": "Música Lombarda"
+ },
+ {
+  "id": "musica-londrinense",
+  "name": "Música Londrinense"
+ },
+ {
+  "id": "musica-madeirense",
+  "name": "Música Madeirense"
+ },
+ {
+  "id": "musica-mallorquina",
+  "name": "Música Mallorquina"
+ },
+ {
+  "id": "musica-mapuche",
+  "name": "Música Mapuche"
+ },
+ {
+  "id": "musica-maranhense",
+  "name": "Música Maranhense"
+ },
+ {
+  "id": "musica-maringaense",
+  "name": "Música Maringaense"
+ },
+ {
+  "id": "musica-mato-grossense",
+  "name": "Música Mato-grossense"
+ },
+ {
+  "id": "musica-menorquina",
+  "name": "Música Menorquina"
+ },
+ {
+  "id": "musica-mexiquense",
+  "name": "Música Mexiquense"
+ },
+ {
+  "id": "musica-michoacana",
+  "name": "Música Michoacana"
+ },
+ {
+  "id": "musica-mixteca",
+  "name": "Música Mixteca"
+ },
+ {
+  "id": "musica-mocambicana",
+  "name": "Música Moçambicana"
+ },
+ {
+  "id": "musica-mogiana",
+  "name": "Música Mogiana"
+ },
+ {
+  "id": "musica-morelense",
+  "name": "Música Morelense"
+ },
+ {
+  "id": "musica-nayarita",
+  "name": "Música Nayarita"
+ },
+ {
+  "id": "musica-neoleonesa",
+  "name": "Música Neoleonesa"
+ },
+ {
+  "id": "musica-nicaraguense",
+  "name": "Música Nicaragüense"
+ },
+ {
+  "id": "musica-nortena-chilena",
+  "name": "Música Norteña Chilena"
+ },
+ {
+  "id": "musica-nublensina",
+  "name": "Música Nublensina"
+ },
+ {
+  "id": "musica-oaxaquena",
+  "name": "Música Oaxaqueña"
+ },
+ {
+  "id": "musica-occitana",
+  "name": "Música Occitana"
+ },
+ {
+  "id": "musica-otavalena",
+  "name": "Música Otavaleña"
+ },
+ {
+  "id": "musica-para-criancas",
+  "name": "Música para Crianças"
+ },
+ {
+  "id": "musica-paraibana",
+  "name": "Música Paraibana"
+ },
+ {
+  "id": "musica-paranaense",
+  "name": "Música Paranaense"
+ },
+ {
+  "id": "musica-per-bambini",
+  "name": "Musica per Bambini"
+ },
+ {
+  "id": "musica-pernambucana",
+  "name": "Música Pernambucana"
+ },
+ {
+  "id": "musica-piauiense",
+  "name": "Música Piauiense"
+ },
+ {
+  "id": "musica-piemonteisa",
+  "name": "Música Piemonteisa"
+ },
+ {
+  "id": "musica-pitiusa",
+  "name": "Música Pitiusa"
+ },
+ {
+  "id": "musica-poblana",
+  "name": "Música Poblana"
+ },
+ {
+  "id": "musica-ponta-grossense",
+  "name": "Música Ponta-grossense"
+ },
+ {
+  "id": "musica-popular-amazonense",
+  "name": "Música Popular Amazonense"
+ },
+ {
+  "id": "musica-popular-mineira",
+  "name": "Música Popular Mineira"
+ },
+ {
+  "id": "musica-popular-paraense",
+  "name": "Música Popular Paraense"
+ },
+ {
+  "id": "musica-popular-uruguaya",
+  "name": "Música Popular Uruguaya"
+ },
+ {
+  "id": "musica-portuguesa-contemporanea",
+  "name": "Música Portuguesa Contemporânea"
+ },
+ {
+  "id": "musica-potiguar",
+  "name": "Música Potiguar"
+ },
+ {
+  "id": "musica-potosina",
+  "name": "Música Potosina"
+ },
+ {
+  "id": "musica-prehispanica",
+  "name": "Música Prehispánica"
+ },
+ {
+  "id": "musica-puntana",
+  "name": "Música Puntana"
+ },
+ {
+  "id": "musica-purepecha",
+  "name": "Música Purépecha"
+ },
+ {
+  "id": "musica-queretana",
+  "name": "Música Queretana"
+ },
+ {
+  "id": "musica-quintanarroense",
+  "name": "Música Quintanarroense"
+ },
+ {
+  "id": "musica-rapa-nui",
+  "name": "Música Rapa Nui"
+ }
+]

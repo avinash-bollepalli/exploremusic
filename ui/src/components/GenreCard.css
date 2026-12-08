@@ -130,7 +130,7 @@
   text-overflow: ellipsis;
 }
 .genre-badge__name--small {
-  margin-top: calc(var(--badge-w, 124px) * 0.22);
+  margin-top: 0;
   font-size: calc(var(--badge-w, 124px) * 0.09);
 }
 .genre-badge__name--bpm {

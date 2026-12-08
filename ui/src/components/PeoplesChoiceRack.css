@@ -1,0 +1,55 @@
+.pc-rack {
+  list-style: none;
+  margin: 0 0 3rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 0.75rem;
+}
+
+.pc-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 96px;
+  padding: 0.85rem 0.5rem;
+  border-radius: 14px;
+  background: var(--card-gradient, var(--card-color));
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 6px 18px -8px var(--card-color);
+  transition: transform 0.2s ease;
+}
+
+.pc-badge:hover,
+.pc-badge:focus-visible {
+  transform: translateY(-3px);
+}
+
+.pc-badge:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.pc-badge__emoji {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.pc-badge__name {
+  font-size: 0.85rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pc-badge {
+    transition: none;
+  }
+  .pc-badge:hover,
+  .pc-badge:focus-visible {
+    transform: none;
+  }
+}

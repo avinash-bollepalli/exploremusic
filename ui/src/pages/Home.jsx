@@ -1,7 +1,9 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { bpmBuckets } from '../data/bpmBuckets'
+import { getParentGenresInRange } from '../utils/bpm'
 import GenreCard from '../components/GenreCard'
 import EtchedAccretion from '../components/EtchedAccretion'
+import PeoplesChoiceRack from '../components/PeoplesChoiceRack'
 import './Home.css'
 
 const MIN_PITCH = 58 // px, comfortable rail spacing per badge before switching to carousel
@@ -38,6 +40,20 @@ export default function Home() {
 
   const count = bpmBuckets.length
   const isRail = stageWidth >= count * MIN_PITCH
+
+  // Each bucket's own genre list, derived by BPM-range overlap against the
+  // single genres.js catalogue (see utils/bpm.js) — GenreCard's back face
+  // and the caption line below both just read `.genres` as before. Only
+  // parent/standalone genres are listed (e.g. "House", not all eight House
+  // variants) — child genres are only reachable via their parent's own
+  // /genre/:id page.
+  const enrichedBuckets = useMemo(
+    () => bpmBuckets.map((bucket) => ({
+      ...bucket,
+      genres: getParentGenresInRange(bucket.bpmRange).map((g) => g.name),
+    })),
+    []
+  )
 
   useEffect(() => {
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)')
@@ -184,7 +200,7 @@ export default function Home() {
     setCaptionShowingBack(flipped)
   }, [])
 
-  const captionBucket = captionIndex !== null ? bpmBuckets[captionIndex] : null
+  const captionBucket = captionIndex !== null ? enrichedBuckets[captionIndex] : null
   const captionTitle = captionBucket
     ? `${captionBucket.bpmRange} BPM — ${captionBucket.genres.join(', ')}`
     : 'Click any tempo range to see which genres live there'
@@ -214,6 +230,18 @@ export default function Home() {
         </div>
       </EtchedAccretion>
 
+      {/* People's Choice — parent genres, each linking to its own genre page */}
+      <section className="genres-section" aria-label="People's choice genres">
+        <div className="container">
+          <div className="genres-section__header">
+            <h2 className="genres-section__title">
+              People's <span className="gradient-text">Choice</span>
+            </h2>
+          </div>
+          <PeoplesChoiceRack />
+        </div>
+      </section>
+
       {/* Genre Rail */}
       <section className="genres-section" id="genres" aria-label="Music genres">
         <div className="container">
@@ -235,7 +263,7 @@ export default function Home() {
           >
             <span className="genre-rail__bar" aria-hidden="true" />
             <div className="genre-rail__track" role="list">
-              {bpmBuckets.map((bucket, i) => (
+              {enrichedBuckets.map((bucket, i) => (
                 <GenreCard
                   key={bucket.id}
                   genre={bucket}

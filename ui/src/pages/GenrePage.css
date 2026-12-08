@@ -189,6 +189,21 @@
   border-radius: 4px;
 }
 
+/* Sub-genres (children of this genre) */
+.sub-genres {
+  padding: var(--space-xl) 0 0;
+}
+.sub-genres__title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: var(--space-lg);
+}
+.sub-genres__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--space-md);
+}
+
 /* Related genres */
 .related-genres {
   padding: 0 0 var(--space-3xl);
@@ -237,5 +252,6 @@
 
 @media (max-width: 600px) {
   .genre-artists__grid      { grid-template-columns: repeat(2, 1fr); }
+  .sub-genres__grid         { grid-template-columns: repeat(2, 1fr); }
   .related-genres__grid     { grid-template-columns: 1fr; }
 }

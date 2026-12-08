@@ -1,0 +1,2262 @@
+[
+ {
+  "id": "musica-rondoniense",
+  "name": "Música Rondoniense"
+ },
+ {
+  "id": "musica-roraimense",
+  "name": "Música Roraimense"
+ },
+ {
+  "id": "musica-sammarinese",
+  "name": "Música Sammarinese"
+ },
+ {
+  "id": "musica-santomense",
+  "name": "Música Santomense"
+ },
+ {
+  "id": "musica-sarda",
+  "name": "Música Sarda"
+ },
+ {
+  "id": "musica-sergipana",
+  "name": "Música Sergipana"
+ },
+ {
+  "id": "musica-sinaloense",
+  "name": "Música Sinaloense"
+ },
+ {
+  "id": "musica-sinfonica",
+  "name": "Música Sinfónica"
+ },
+ {
+  "id": "musica-sonorense",
+  "name": "Música Sonorense"
+ },
+ {
+  "id": "musica-sudcaliforniana",
+  "name": "Música Sudcaliforniana"
+ },
+ {
+  "id": "musica-sul-mato-grossense",
+  "name": "Música Sul-mato-grossense"
+ },
+ {
+  "id": "musica-tabasquena",
+  "name": "Música Tabasqueña"
+ },
+ {
+  "id": "musica-tamaulipeca",
+  "name": "Música Tamaulipeca"
+ },
+ {
+  "id": "musica-timor-leste",
+  "name": "Música Timor-Leste"
+ },
+ {
+  "id": "musica-tlaxcalteca",
+  "name": "Música Tlaxcalteca"
+ },
+ {
+  "id": "musica-triste-brasileira",
+  "name": "Música Triste Brasileira"
+ },
+ {
+  "id": "musica-tropical-guatemalteca",
+  "name": "Música Tropical Guatemalteca"
+ },
+ {
+  "id": "musica-urbana-oaxaquena",
+  "name": "Música Urbana Oaxaqueña"
+ },
+ {
+  "id": "musica-valenciana",
+  "name": "Música Valenciana"
+ },
+ {
+  "id": "musica-wixarika",
+  "name": "Música Wixárika"
+ },
+ {
+  "id": "musica-yucateca",
+  "name": "Música Yucateca"
+ },
+ {
+  "id": "musical-advocacy",
+  "name": "Musical Advocacy"
+ },
+ {
+  "id": "musicas-espiritas",
+  "name": "Músicas Espíritas"
+ },
+ {
+  "id": "musiikkia-lapista",
+  "name": "Musiikkia Lapista"
+ },
+ {
+  "id": "musiikkia-lapsille",
+  "name": "Musiikkia Lapsille"
+ },
+ {
+  "id": "musikkorps",
+  "name": "Musikkorps"
+ },
+ {
+  "id": "musique-acadienne",
+  "name": "Musique Acadienne"
+ },
+ {
+  "id": "musique-alsacienne",
+  "name": "Musique Alsacienne"
+ },
+ {
+  "id": "musique-ancienne",
+  "name": "Musique Ancienne"
+ },
+ {
+  "id": "musique-centrafricaine",
+  "name": "Musique Centrafricaine"
+ },
+ {
+  "id": "musique-comorienne",
+  "name": "Musique Comorienne"
+ },
+ {
+  "id": "musique-guadeloupe",
+  "name": "Musique Guadeloupe"
+ },
+ {
+  "id": "musique-mahoraise",
+  "name": "Musique Mahoraise"
+ },
+ {
+  "id": "musique-mandingue",
+  "name": "Musique Mandingue"
+ },
+ {
+  "id": "musique-mariage-algerien",
+  "name": "Musique Mariage Algérien"
+ },
+ {
+  "id": "musique-militaire",
+  "name": "Musique Militaire"
+ },
+ {
+  "id": "musique-nigerienne",
+  "name": "Musique Nigérienne"
+ },
+ {
+  "id": "musique-peule",
+  "name": "Musique Peule"
+ },
+ {
+  "id": "musique-pour-enfant-quebecois",
+  "name": "Musique Pour Enfant Québécois"
+ },
+ {
+  "id": "musique-pour-enfants",
+  "name": "Musique Pour Enfants"
+ },
+ {
+  "id": "musique-soninke",
+  "name": "Musique Soninke"
+ },
+ {
+  "id": "musique-tahitienne",
+  "name": "Musique Tahitienne"
+ },
+ {
+  "id": "musique-tchadienne",
+  "name": "Musique Tchadienne"
+ },
+ {
+  "id": "musique-touareg",
+  "name": "Musique Touareg"
+ },
+ {
+  "id": "musique-traditionnelle-comorienne",
+  "name": "Musique Traditionnelle Comorienne"
+ },
+ {
+  "id": "musique-traditionnelle-congolaise",
+  "name": "Musique Traditionnelle Congolaise"
+ },
+ {
+  "id": "musique-urbaine-brazzaville",
+  "name": "Musique Urbaine Brazzaville"
+ },
+ {
+  "id": "musique-urbaine-kinshasa",
+  "name": "Musique Urbaine Kinshasa"
+ },
+ {
+  "id": "muzica-ardeleneasca",
+  "name": "Muzica Ardelenească"
+ },
+ {
+  "id": "muzica-banateana",
+  "name": "Muzica Bănățeană"
+ },
+ {
+  "id": "muzica-bisericeasca",
+  "name": "Muzica Bisericească"
+ },
+ {
+  "id": "muzica-copii",
+  "name": "Muzica Copii"
+ },
+ {
+  "id": "muzica-crestina",
+  "name": "Muzica Creștină"
+ },
+ {
+  "id": "muzica-etno",
+  "name": "Muzica Etno"
+ },
+ {
+  "id": "muzica-maramureseana",
+  "name": "Muzica Maramureșeană"
+ },
+ {
+  "id": "muzica-moldoveneasca",
+  "name": "Muzica Moldovenească"
+ },
+ {
+  "id": "muzica-usoara",
+  "name": "Muzică Ușoară"
+ },
+ {
+  "id": "muziek-voor-kinderen",
+  "name": "Muziek Voor Kinderen"
+ },
+ {
+  "id": "muzika-l-yeladim",
+  "name": "Muzika L\\"
+ },
+ {
+  "id": "nordnorsk-musikk",
+  "name": "Nordnorsk Musikk"
+ },
+ {
+  "id": "nova-musica-amazonense",
+  "name": "Nova Música Amazonense"
+ },
+ {
+  "id": "nova-musica-carioca",
+  "name": "Nova Música Carioca"
+ },
+ {
+  "id": "nova-musica-maranhense",
+  "name": "Nova Música Maranhense"
+ },
+ {
+  "id": "nova-musica-paulista",
+  "name": "Nova Música Paulista"
+ },
+ {
+  "id": "nova-musica-pernambucana",
+  "name": "Nova Música Pernambucana"
+ },
+ {
+  "id": "piratenmuziek",
+  "name": "Piratenmuziek"
+ },
+ {
+  "id": "rogaland-musikk",
+  "name": "Rogaland Musikk"
+ },
+ {
+  "id": "schrammelmusik",
+  "name": "Schrammelmusik"
+ },
+ {
+  "id": "skansk-musik",
+  "name": "Skånsk Musik"
+ },
+ {
+  "id": "stubenmusik",
+  "name": "Stubenmusik"
+ },
+ {
+  "id": "trondersk-musikk",
+  "name": "Trøndersk Musikk"
+ },
+ {
+  "id": "acid-rock",
+  "name": "Acid Rock"
+ },
+ {
+  "id": "action-rock",
+  "name": "Action Rock"
+ },
+ {
+  "id": "african-rock",
+  "name": "African Rock"
+ },
+ {
+  "id": "album-rock",
+  "name": "Album Rock"
+ },
+ {
+  "id": "anadolu-rock",
+  "name": "Anadolu Rock"
+ },
+ {
+  "id": "austin-rock",
+  "name": "Austin Rock"
+ },
+ {
+  "id": "avant-rock",
+  "name": "Avant-Rock"
+ },
+ {
+  "id": "boston-rock",
+  "name": "Boston Rock"
+ },
+ {
+  "id": "crack-rock-steady",
+  "name": "Crack Rock Steady"
+ },
+ {
+  "id": "dance-rock",
+  "name": "Dance Rock"
+ },
+ {
+  "id": "deep-active-rock",
+  "name": "Deep Active Rock"
+ },
+ {
+  "id": "detroit-rock",
+  "name": "Detroit Rock"
+ },
+ {
+  "id": "euskal-rock",
+  "name": "Euskal Rock"
+ },
+ {
+  "id": "future-rock",
+  "name": "Future Rock"
+ },
+ {
+  "id": "galician-rock",
+  "name": "Galician Rock"
+ },
+ {
+  "id": "geek-rock",
+  "name": "Geek Rock"
+ },
+ {
+  "id": "idol-rock",
+  "name": "Idol Rock"
+ },
+ {
+  "id": "lovers-rock",
+  "name": "Lovers Rock"
+ },
+ {
+  "id": "modern-alternative-rock",
+  "name": "Modern Alternative Rock"
+ },
+ {
+  "id": "novo-rock-gaucho",
+  "name": "Novo Rock Gaúcho"
+ },
+ {
+  "id": "permanent-wave",
+  "name": "Permanent Wave"
+ },
+ {
+  "id": "pittsburgh-rock",
+  "name": "Pittsburgh Rock"
+ },
+ {
+  "id": "pub-rock",
+  "name": "Pub Rock"
+ },
+ {
+  "id": "punta-rock",
+  "name": "Punta Rock"
+ },
+ {
+  "id": "raga-rock",
+  "name": "Raga Rock"
+ },
+ {
+  "id": "rhythm-rock",
+  "name": "Rhythm Rock"
+ },
+ {
+  "id": "rock-abc-paulista",
+  "name": "Rock ABC Paulista"
+ },
+ {
+  "id": "rock-alagoano",
+  "name": "Rock Alagoano"
+ },
+ {
+  "id": "rock-alternatif-francais",
+  "name": "Rock Alternatif Français"
+ },
+ {
+  "id": "rock-alternativo-brasileiro",
+  "name": "Rock Alternativo Brasileiro"
+ },
+ {
+  "id": "rock-alternativo-espanol",
+  "name": "Rock Alternativo Español"
+ },
+ {
+  "id": "rock-andaluz",
+  "name": "Rock Andaluz"
+ },
+ {
+  "id": "rock-baiano",
+  "name": "Rock Baiano"
+ },
+ {
+  "id": "rock-brasiliense",
+  "name": "Rock Brasiliense"
+ },
+ {
+  "id": "rock-caipira",
+  "name": "Rock Caipira"
+ },
+ {
+  "id": "rock-campineiro",
+  "name": "Rock Campineiro"
+ },
+ {
+  "id": "rock-catala",
+  "name": "Rock Català"
+ },
+ {
+  "id": "rock-catarinense",
+  "name": "Rock Catarinense"
+ },
+ {
+  "id": "rock-catracho",
+  "name": "Rock Catracho"
+ },
+ {
+  "id": "rock-cearense",
+  "name": "Rock Cearense"
+ },
+ {
+  "id": "rock-chapin",
+  "name": "Rock Chapín"
+ },
+ {
+  "id": "rock-cristao-fluminense",
+  "name": "Rock Cristão Fluminense"
+ },
+ {
+  "id": "rock-cristiano",
+  "name": "Rock Cristiano"
+ },
+ {
+  "id": "rock-curitibano",
+  "name": "Rock Curitibano"
+ },
+ {
+  "id": "rock-drums",
+  "name": "Rock Drums"
+ },
+ {
+  "id": "rock-en-asturiano",
+  "name": "Rock en Asturiano"
+ },
+ {
+  "id": "rock-en-espanol",
+  "name": "Rock en Español"
+ },
+ {
+  "id": "rock-gaucho",
+  "name": "Rock Gaúcho"
+ },
+ {
+  "id": "rock-goiano",
+  "name": "Rock Goiano"
+ },
+ {
+  "id": "rock-gotico",
+  "name": "Rock Gótico"
+ },
+ {
+  "id": "rock-in-opposition",
+  "name": "Rock in Opposition"
+ },
+ {
+  "id": "rock-independant-francais",
+  "name": "Rock Indépendant Français"
+ },
+ {
+  "id": "rock-kapak",
+  "name": "Rock Kapak"
+ },
+ {
+  "id": "rock-keyboard",
+  "name": "Rock Keyboard"
+ },
+ {
+  "id": "rock-mineiro",
+  "name": "Rock Mineiro"
+ },
+ {
+  "id": "rock-nacional",
+  "name": "Rock Nacional"
+ },
+ {
+  "id": "rock-nacional-brasileiro",
+  "name": "Rock Nacional Brasileiro"
+ },
+ {
+  "id": "rock-nacional-feminino",
+  "name": "Rock Nacional Feminino"
+ },
+ {
+  "id": "rock-nica",
+  "name": "Rock Nica"
+ },
+ {
+  "id": "rock-of-gibraltar",
+  "name": "Rock of Gibraltar"
+ },
+ {
+  "id": "rock-paraense",
+  "name": "Rock Paraense"
+ },
+ {
+  "id": "rock-paraibano",
+  "name": "Rock Paraibano"
+ },
+ {
+  "id": "rock-pernambucano",
+  "name": "Rock Pernambucano"
+ },
+ {
+  "id": "rock-piauiense",
+  "name": "Rock Piauiense"
+ },
+ {
+  "id": "rock-potiguar",
+  "name": "Rock Potiguar"
+ },
+ {
+  "id": "rock-progressif-francais",
+  "name": "Rock Progressif Français"
+ },
+ {
+  "id": "rock-quebecois",
+  "name": "Rock Québécois"
+ },
+ {
+  "id": "rock-sergipano",
+  "name": "Rock Sergipano"
+ },
+ {
+  "id": "rock-sul-mato-grossense",
+  "name": "Rock Sul-Mato-Grossense"
+ },
+ {
+  "id": "rock-tico",
+  "name": "Rock Tico"
+ },
+ {
+  "id": "rock-uruguayo",
+  "name": "Rock Uruguayo"
+ },
+ {
+  "id": "rock-and-roll",
+  "name": "Rock and Roll"
+ },
+ {
+  "id": "sleaze-rock",
+  "name": "Sleaze Rock"
+ },
+ {
+  "id": "suomi-rock",
+  "name": "Suomi Rock"
+ },
+ {
+  "id": "swamp-rock",
+  "name": "Swamp Rock"
+ },
+ {
+  "id": "trash-rock",
+  "name": "Trash Rock"
+ },
+ {
+  "id": "trop-rock",
+  "name": "Trop Rock"
+ },
+ {
+  "id": "varmland-rock",
+  "name": "Värmland Rock"
+ },
+ {
+  "id": "yugoslav-rock",
+  "name": "Yugoslav Rock"
+ },
+ {
+  "id": "aarhus-indie",
+  "name": "Aarhus Indie"
+ },
+ {
+  "id": "aberdeen-indie",
+  "name": "Aberdeen Indie"
+ },
+ {
+  "id": "adelaide-indie",
+  "name": "Adelaide Indie"
+ },
+ {
+  "id": "alabama-indie",
+  "name": "Alabama Indie"
+ },
+ {
+  "id": "alaska-indie",
+  "name": "Alaska Indie"
+ },
+ {
+  "id": "albany-ny-indie",
+  "name": "Albany NY Indie"
+ },
+ {
+  "id": "albuquerque-indie",
+  "name": "Albuquerque Indie"
+ },
+ {
+  "id": "ann-arbor-indie",
+  "name": "Ann Arbor Indie"
+ },
+ {
+  "id": "arkansas-indie",
+  "name": "Arkansas Indie"
+ },
+ {
+  "id": "arunachal-indie",
+  "name": "Arunachal Indie"
+ },
+ {
+  "id": "asbury-park-indie",
+  "name": "Asbury Park Indie"
+ },
+ {
+  "id": "asheville-indie",
+  "name": "Asheville Indie"
+ },
+ {
+  "id": "athens-indie",
+  "name": "Athens Indie"
+ },
+ {
+  "id": "atlanta-indie",
+  "name": "Atlanta Indie"
+ },
+ {
+  "id": "auckland-indie",
+  "name": "Auckland Indie"
+ },
+ {
+  "id": "austindie",
+  "name": "Austindie"
+ },
+ {
+  "id": "baja-indie",
+  "name": "Baja Indie"
+ },
+ {
+  "id": "bali-indie",
+  "name": "Bali Indie"
+ },
+ {
+  "id": "balikpapan-indie",
+  "name": "Balikpapan Indie"
+ },
+ {
+  "id": "baltimore-indie",
+  "name": "Baltimore Indie"
+ },
+ {
+  "id": "bandung-indie",
+  "name": "Bandung Indie"
+ },
+ {
+  "id": "bangalore-indie",
+  "name": "Bangalore Indie"
+ },
+ {
+  "id": "basel-indie",
+  "name": "Basel Indie"
+ },
+ {
+  "id": "bath-indie",
+  "name": "Bath Indie"
+ },
+ {
+  "id": "baton-rouge-indie",
+  "name": "Baton Rouge Indie"
+ },
+ {
+  "id": "bay-area-indie",
+  "name": "Bay Area Indie"
+ },
+ {
+  "id": "belfast-indie",
+  "name": "Belfast Indie"
+ },
+ {
+  "id": "belo-horizonte-indie",
+  "name": "Belo Horizonte Indie"
+ },
+ {
+  "id": "bergamo-indie",
+  "name": "Bergamo Indie"
+ },
+ {
+  "id": "bergen-indie",
+  "name": "Bergen Indie"
+ },
+ {
+  "id": "bern-indie",
+  "name": "Bern Indie"
+ },
+ {
+  "id": "birmingham-indie",
+  "name": "Birmingham Indie"
+ },
+ {
+  "id": "bogor-indie",
+  "name": "Bogor Indie"
+ },
+ {
+  "id": "bohol-indie",
+  "name": "Bohol Indie"
+ },
+ {
+  "id": "boston-indie",
+  "name": "Boston Indie"
+ },
+ {
+  "id": "brasilia-indie",
+  "name": "Brasília Indie"
+ },
+ {
+  "id": "brighton-indie",
+  "name": "Brighton Indie"
+ },
+ {
+  "id": "brisbane-indie",
+  "name": "Brisbane Indie"
+ },
+ {
+  "id": "bristol-indie",
+  "name": "Bristol Indie"
+ },
+ {
+  "id": "brno-indie",
+  "name": "Brno Indie"
+ },
+ {
+  "id": "brooklyn-indie",
+  "name": "Brooklyn Indie"
+ },
+ {
+  "id": "buffalo-ny-indie",
+  "name": "Buffalo NY Indie"
+ },
+ {
+  "id": "bury-st-edmunds-indie",
+  "name": "Bury St Edmunds Indie"
+ },
+ {
+  "id": "calgary-indie",
+  "name": "Calgary Indie"
+ },
+ {
+  "id": "cambridgeshire-indie",
+  "name": "Cambridgeshire Indie"
+ },
+ {
+  "id": "canberra-indie",
+  "name": "Canberra Indie"
+ },
+ {
+  "id": "cape-breton-indie",
+  "name": "Cape Breton Indie"
+ },
+ {
+  "id": "cape-town-indie",
+  "name": "Cape Town Indie"
+ },
+ {
+  "id": "caracas-indie",
+  "name": "Caracas Indie"
+ },
+ {
+  "id": "cardiff-indie",
+  "name": "Cardiff Indie"
+ },
+ {
+  "id": "cdmx-indie",
+  "name": "CDMX Indie"
+ },
+ {
+  "id": "cdo-indie",
+  "name": "CDO Indie"
+ },
+ {
+  "id": "channel-islands-indie",
+  "name": "Channel Islands Indie"
+ },
+ {
+  "id": "charlotte-nc-indie",
+  "name": "Charlotte NC Indie"
+ },
+ {
+  "id": "charlottesville-indie",
+  "name": "Charlottesville Indie"
+ },
+ {
+  "id": "chattanooga-indie",
+  "name": "Chattanooga Indie"
+ },
+ {
+  "id": "chennai-indie",
+  "name": "Chennai Indie"
+ },
+ {
+  "id": "chicago-indie",
+  "name": "Chicago Indie"
+ },
+ {
+  "id": "chihuahua-indie",
+  "name": "Chihuahua Indie"
+ },
+ {
+  "id": "christchurch-indie",
+  "name": "Christchurch Indie"
+ },
+ {
+  "id": "cincinnati-indie",
+  "name": "Cincinnati Indie"
+ },
+ {
+  "id": "cleveland-indie",
+  "name": "Cleveland Indie"
+ },
+ {
+  "id": "cologne-indie",
+  "name": "Cologne Indie"
+ },
+ {
+  "id": "columbus-ohio-indie",
+  "name": "Columbus Ohio Indie"
+ },
+ {
+  "id": "concepcion-indie",
+  "name": "Concepción Indie"
+ },
+ {
+  "id": "connecticut-indie",
+  "name": "Connecticut Indie"
+ },
+ {
+  "id": "cork-indie",
+  "name": "Cork Indie"
+ },
+ {
+  "id": "cornwall-indie",
+  "name": "Cornwall Indie"
+ },
+ {
+  "id": "coventry-indie",
+  "name": "Coventry Indie"
+ },
+ {
+  "id": "dalarna-indie",
+  "name": "Dalarna Indie"
+ },
+ {
+  "id": "dallas-indie",
+  "name": "Dallas Indie"
+ },
+ {
+  "id": "dayton-indie",
+  "name": "Dayton Indie"
+ },
+ {
+  "id": "dc-indie",
+  "name": "DC Indie"
+ },
+ {
+  "id": "delaware-indie",
+  "name": "Delaware Indie"
+ },
+ {
+  "id": "denton-tx-indie",
+  "name": "Denton TX Indie"
+ },
+ {
+  "id": "denver-indie",
+  "name": "Denver Indie"
+ },
+ {
+  "id": "derby-indie",
+  "name": "Derby Indie"
+ },
+ {
+  "id": "derry-indie",
+  "name": "Derry Indie"
+ },
+ {
+  "id": "detroit-indie",
+  "name": "Detroit Indie"
+ },
+ {
+  "id": "devon-indie",
+  "name": "Devon Indie"
+ },
+ {
+  "id": "dortmund-indie",
+  "name": "Dortmund Indie"
+ },
+ {
+  "id": "dresden-indie",
+  "name": "Dresden Indie"
+ },
+ {
+  "id": "dublin-indie",
+  "name": "Dublin Indie"
+ },
+ {
+  "id": "duluth-indie",
+  "name": "Duluth Indie"
+ },
+ {
+  "id": "dundee-indie",
+  "name": "Dundee Indie"
+ },
+ {
+  "id": "dunedin-indie",
+  "name": "Dunedin Indie"
+ },
+ {
+  "id": "dusseldorf-indie",
+  "name": "Düsseldorf Indie"
+ },
+ {
+  "id": "east-anglia-indie",
+  "name": "East Anglia Indie"
+ },
+ {
+  "id": "eau-claire-indie",
+  "name": "Eau Claire Indie"
+ },
+ {
+  "id": "edinburgh-indie",
+  "name": "Edinburgh Indie"
+ },
+ {
+  "id": "edmonton-indie",
+  "name": "Edmonton Indie"
+ },
+ {
+  "id": "el-paso-indie",
+  "name": "El Paso Indie"
+ },
+ {
+  "id": "essex-indie",
+  "name": "Essex Indie"
+ },
+ {
+  "id": "eugene-indie",
+  "name": "Eugene Indie"
+ },
+ {
+  "id": "euskal-indie",
+  "name": "Euskal Indie"
+ },
+ {
+  "id": "firenze-indie",
+  "name": "Firenze Indie"
+ },
+ {
+  "id": "fort-wayne-indie",
+  "name": "Fort Wayne Indie"
+ },
+ {
+  "id": "fort-worth-indie",
+  "name": "Fort Worth Indie"
+ },
+ {
+  "id": "frankfurt-indie",
+  "name": "Frankfurt Indie"
+ },
+ {
+  "id": "fremantle-indie",
+  "name": "Fremantle Indie"
+ },
+ {
+  "id": "gainesville-indie",
+  "name": "Gainesville Indie"
+ },
+ {
+  "id": "galician-indie",
+  "name": "Galician Indie"
+ },
+ {
+  "id": "galway-indie",
+  "name": "Galway Indie"
+ },
+ {
+  "id": "ghent-indie",
+  "name": "Ghent Indie"
+ },
+ {
+  "id": "glasgow-indie",
+  "name": "Glasgow Indie"
+ },
+ {
+  "id": "gothenburg-indie",
+  "name": "Gothenburg Indie"
+ },
+ {
+  "id": "granada-indie",
+  "name": "Granada Indie"
+ },
+ {
+  "id": "grand-rapids-indie",
+  "name": "Grand Rapids Indie"
+ },
+ {
+  "id": "graz-indie",
+  "name": "Graz Indie"
+ },
+ {
+  "id": "guadalajara-indie",
+  "name": "Guadalajara Indie"
+ },
+ {
+  "id": "halifax-indie",
+  "name": "Halifax Indie"
+ },
+ {
+  "id": "hamburg-indie",
+  "name": "Hamburg Indie"
+ },
+ {
+  "id": "hamilton-on-indie",
+  "name": "Hamilton ON Indie"
+ },
+ {
+  "id": "hampton-roads-indie",
+  "name": "Hampton Roads Indie"
+ },
+ {
+  "id": "hokkaido-indie",
+  "name": "Hokkaido Indie"
+ },
+ {
+  "id": "houston-indie",
+  "name": "Houston Indie"
+ },
+ {
+  "id": "hull-indie",
+  "name": "Hull Indie"
+ },
+ {
+  "id": "idaho-indie",
+  "name": "Idaho Indie"
+ },
+ {
+  "id": "indie-arequipeno",
+  "name": "Indie Arequipeño"
+ },
+ {
+  "id": "indie-asturiana",
+  "name": "Indie Asturiana"
+ },
+ {
+  "id": "indie-campechano",
+  "name": "Indie Campechano"
+ },
+ {
+  "id": "indie-canario",
+  "name": "Indie Canario"
+ },
+ {
+  "id": "indie-cantabria",
+  "name": "Indie Cantabria"
+ },
+ {
+  "id": "indie-catala",
+  "name": "Indie Català"
+ },
+ {
+  "id": "indie-catracho",
+  "name": "Indie Catracho"
+ },
+ {
+  "id": "indie-cordoba",
+  "name": "Indie Córdoba"
+ },
+ {
+  "id": "indie-cristao",
+  "name": "Indie Cristão"
+ },
+ {
+  "id": "indie-curitibano",
+  "name": "Indie Curitibano"
+ },
+ {
+  "id": "indie-emo",
+  "name": "Indie Emo"
+ },
+ {
+  "id": "indie-emo-rock",
+  "name": "Indie Emo Rock"
+ },
+ {
+  "id": "indie-extremena",
+  "name": "Indie Extremeña"
+ },
+ {
+  "id": "indie-fuzzpop",
+  "name": "Indie Fuzzpop"
+ },
+ {
+  "id": "indie-hidalguense",
+  "name": "Indie Hidalguense"
+ },
+ {
+  "id": "indie-hidrocalido",
+  "name": "Indie Hidrocálido"
+ },
+ {
+  "id": "indie-jazz",
+  "name": "Indie Jazz"
+ },
+ {
+  "id": "indie-liguria",
+  "name": "Indie Liguria"
+ },
+ {
+  "id": "indie-michoacano",
+  "name": "Indie Michoacano"
+ },
+ {
+  "id": "indie-napoletano",
+  "name": "Indie Napoletano"
+ },
+ {
+  "id": "indie-nica",
+  "name": "Indie Nica"
+ },
+ {
+  "id": "indie-nordeste-argentino",
+  "name": "Indie Nordeste Argentino"
+ },
+ {
+  "id": "indie-paraense",
+  "name": "Indie Paraense"
+ },
+ {
+  "id": "indie-platense",
+  "name": "Indie Platense"
+ },
+ {
+  "id": "indie-poblano",
+  "name": "Indie Poblano"
+ },
+ {
+  "id": "indie-psych-pop",
+  "name": "Indie Psych-Pop"
+ },
+ {
+  "id": "indie-punk",
+  "name": "Indie Punk"
+ },
+ {
+  "id": "indie-quebecois",
+  "name": "Indie Québécois"
+ },
+ {
+  "id": "indie-queretano",
+  "name": "Indie Queretano"
+ },
+ {
+  "id": "indie-salvadoreno",
+  "name": "Indie Salvadoreño"
+ },
+ {
+  "id": "indie-siciliano",
+  "name": "Indie Siciliano"
+ },
+ {
+  "id": "indie-soul",
+  "name": "Indie Soul"
+ },
+ {
+  "id": "indie-sudcaliforniano",
+  "name": "Indie Sudcaliforniano"
+ },
+ {
+  "id": "indie-surf",
+  "name": "Indie Surf"
+ },
+ {
+  "id": "indie-tabasqueno",
+  "name": "Indie Tabasqueño"
+ },
+ {
+  "id": "indie-tico",
+  "name": "Indie Tico"
+ },
+ {
+  "id": "indie-triste",
+  "name": "Indie Triste"
+ },
+ {
+  "id": "indie-trujillano",
+  "name": "Indie Trujillano"
+ },
+ {
+  "id": "indie-tucumano",
+  "name": "Indie Tucumano"
+ },
+ {
+  "id": "indie-valenciana",
+  "name": "Indie Valenciana"
+ },
+ {
+  "id": "indie-veneto",
+  "name": "Indie Veneto"
+ },
+ {
+  "id": "indiecoustica",
+  "name": "Indiecoustica"
+ },
+ {
+  "id": "indy-indie",
+  "name": "Indy Indie"
+ },
+ {
+  "id": "iowa-indie",
+  "name": "Iowa Indie"
+ },
+ {
+  "id": "isle-of-man-indie",
+  "name": "Isle of Man Indie"
+ },
+ {
+  "id": "isle-of-wight-indie",
+  "name": "Isle of Wight Indie"
+ },
+ {
+  "id": "jacksonville-indie",
+  "name": "Jacksonville Indie"
+ },
+ {
+  "id": "kalmar-indie",
+  "name": "Kalmar Indie"
+ },
+ {
+  "id": "kansai-indie",
+  "name": "Kansai Indie"
+ },
+ {
+  "id": "kansas-indie",
+  "name": "Kansas Indie"
+ },
+ {
+  "id": "kc-indie",
+  "name": "KC Indie"
+ },
+ {
+  "id": "kelowna-bc-indie",
+  "name": "Kelowna BC Indie"
+ },
+ {
+  "id": "kent-indie",
+  "name": "Kent Indie"
+ },
+ {
+  "id": "kentucky-indie",
+  "name": "Kentucky Indie"
+ },
+ {
+  "id": "kingston-on-indie",
+  "name": "Kingston ON Indie"
+ },
+ {
+  "id": "knoxville-indie",
+  "name": "Knoxville Indie"
+ },
+ {
+  "id": "kolkata-indie",
+  "name": "Kolkata Indie"
+ },
+ {
+  "id": "kyushu-indie",
+  "name": "Kyushu Indie"
+ },
+ {
+  "id": "la-indie",
+  "name": "LA Indie"
+ },
+ {
+  "id": "lafayette-indie",
+  "name": "Lafayette Indie"
+ },
+ {
+  "id": "lampung-indie",
+  "name": "Lampung Indie"
+ },
+ {
+  "id": "lancashire-indie",
+  "name": "Lancashire Indie"
+ },
+ {
+  "id": "lancaster-pa-indie",
+  "name": "Lancaster PA Indie"
+ },
+ {
+  "id": "lawrence-ks-indie",
+  "name": "Lawrence KS Indie"
+ },
+ {
+  "id": "leeds-indie",
+  "name": "Leeds Indie"
+ },
+ {
+  "id": "leicester-indie",
+  "name": "Leicester Indie"
+ },
+ {
+  "id": "leipzig-indie",
+  "name": "Leipzig Indie"
+ },
+ {
+  "id": "leon-gto-indie",
+  "name": "León GTO Indie"
+ },
+ {
+  "id": "lexington-ky-indie",
+  "name": "Lexington KY Indie"
+ },
+ {
+  "id": "limerick-indie",
+  "name": "Limerick Indie"
+ },
+ {
+  "id": "lincoln-ne-indie",
+  "name": "Lincoln NE Indie"
+ },
+ {
+  "id": "little-rock-indie",
+  "name": "Little Rock Indie"
+ },
+ {
+  "id": "liverpool-indie",
+  "name": "Liverpool Indie"
+ },
+ {
+  "id": "lombok-indie",
+  "name": "Lombok Indie"
+ },
+ {
+  "id": "london-indie",
+  "name": "London Indie"
+ },
+ {
+  "id": "london-on-indie",
+  "name": "London ON Indie"
+ },
+ {
+  "id": "louisville-indie",
+  "name": "Louisville Indie"
+ },
+ {
+  "id": "lund-indie",
+  "name": "Lund Indie"
+ },
+ {
+  "id": "maine-indie",
+  "name": "Maine Indie"
+ },
+ {
+  "id": "malang-indie",
+  "name": "Malang Indie"
+ },
+ {
+  "id": "malmo-indie",
+  "name": "Malmo Indie"
+ },
+ {
+  "id": "manchester-indie",
+  "name": "Manchester Indie"
+ },
+ {
+  "id": "manitoba-indie",
+  "name": "Manitoba Indie"
+ },
+ {
+  "id": "manso-indie",
+  "name": "Manso Indie"
+ },
+ {
+  "id": "melbourne-indie",
+  "name": "Melbourne Indie"
+ },
+ {
+  "id": "memphis-indie",
+  "name": "Memphis Indie"
+ },
+ {
+  "id": "merida-indie",
+  "name": "Merida Indie"
+ },
+ {
+  "id": "miami-indie",
+  "name": "Miami Indie"
+ },
+ {
+  "id": "michigan-indie",
+  "name": "Michigan Indie"
+ },
+ {
+  "id": "milan-indie",
+  "name": "Milan Indie"
+ },
+ {
+  "id": "milwaukee-indie",
+  "name": "Milwaukee Indie"
+ },
+ {
+  "id": "minneapolis-indie",
+  "name": "Minneapolis Indie"
+ },
+ {
+  "id": "mississippi-indie",
+  "name": "Mississippi Indie"
+ },
+ {
+  "id": "missouri-indie",
+  "name": "Missouri Indie"
+ },
+ {
+  "id": "montana-indie",
+  "name": "Montana Indie"
+ },
+ {
+  "id": "monterrey-indie",
+  "name": "Monterrey Indie"
+ },
+ {
+  "id": "montreal-indie",
+  "name": "Montreal Indie"
+ },
+ {
+  "id": "morelos-indie",
+  "name": "Morelos Indie"
+ },
+ {
+  "id": "mumbai-indie",
+  "name": "Mumbai Indie"
+ },
+ {
+  "id": "munich-indie",
+  "name": "Munich Indie"
+ },
+ {
+  "id": "murcia-indie",
+  "name": "Murcia Indie"
+ },
+ {
+  "id": "nagaland-indie",
+  "name": "Nagaland Indie"
+ },
+ {
+  "id": "nantes-indie",
+  "name": "Nantes Indie"
+ },
+ {
+  "id": "nashville-indie",
+  "name": "Nashville Indie"
+ },
+ {
+  "id": "new-brunswick-indie",
+  "name": "New Brunswick Indie"
+ },
+ {
+  "id": "new-delhi-indie",
+  "name": "New Delhi Indie"
+ },
+ {
+  "id": "new-hampshire-indie",
+  "name": "New Hampshire Indie"
+ },
+ {
+  "id": "new-jersey-indie",
+  "name": "New Jersey Indie"
+ },
+ {
+  "id": "new-orleans-indie",
+  "name": "New Orleans Indie"
+ },
+ {
+  "id": "newcastle-indie",
+  "name": "Newcastle Indie"
+ },
+ {
+  "id": "newcastle-nsw-indie",
+  "name": "Newcastle NSW Indie"
+ },
+ {
+  "id": "newfoundland-indie",
+  "name": "Newfoundland Indie"
+ },
+ {
+  "id": "nice-indie",
+  "name": "Nice Indie"
+ },
+ {
+  "id": "normal-indie",
+  "name": "Normal Indie"
+ },
+ {
+  "id": "norman-ok-indie",
+  "name": "Norman OK Indie"
+ },
+ {
+  "id": "norrbotten-indie",
+  "name": "Norrbotten Indie"
+ },
+ {
+  "id": "north-alabama-indie",
+  "name": "North Alabama Indie"
+ },
+ {
+  "id": "north-carolina-indie",
+  "name": "North Carolina Indie"
+ },
+ {
+  "id": "north-dakota-indie",
+  "name": "North Dakota Indie"
+ },
+ {
+  "id": "north-east-england-indie",
+  "name": "North East England Indie"
+ },
+ {
+  "id": "northamptonshire-indie",
+  "name": "Northamptonshire Indie"
+ },
+ {
+  "id": "northwest-china-indie",
+  "name": "Northwest China Indie"
+ },
+ {
+  "id": "nottingham-indie",
+  "name": "Nottingham Indie"
+ },
+ {
+  "id": "oakland-indie",
+  "name": "Oakland Indie"
+ },
+ {
+  "id": "oaxaca-indie",
+  "name": "Oaxaca Indie"
+ },
+ {
+  "id": "oc-indie",
+  "name": "OC Indie"
+ },
+ {
+  "id": "ohio-indie",
+  "name": "Ohio Indie"
+ },
+ {
+  "id": "ok-indie",
+  "name": "OK Indie"
+ },
+ {
+  "id": "okc-indie",
+  "name": "OKC Indie"
+ },
+ {
+  "id": "olympia-wa-indie",
+  "name": "Olympia WA Indie"
+ },
+ {
+  "id": "omaha-indie",
+  "name": "Omaha Indie"
+ },
+ {
+  "id": "ontario-indie",
+  "name": "Ontario Indie"
+ },
+ {
+  "id": "orebro-indie",
+  "name": "Orebro Indie"
+ },
+ {
+  "id": "orlando-indie",
+  "name": "Orlando Indie"
+ },
+ {
+  "id": "oslo-indie",
+  "name": "Oslo Indie"
+ },
+ {
+  "id": "oth-indie",
+  "name": "Oth Indie"
+ },
+ {
+  "id": "ottawa-indie",
+  "name": "Ottawa Indie"
+ },
+ {
+  "id": "oulu-indie",
+  "name": "Oulu Indie"
+ },
+ {
+  "id": "oxford-indie",
+  "name": "Oxford Indie"
+ },
+ {
+  "id": "pei-indie",
+  "name": "PEI Indie"
+ },
+ {
+  "id": "perth-indie",
+  "name": "Perth Indie"
+ },
+ {
+  "id": "philly-indie",
+  "name": "Philly Indie"
+ },
+ {
+  "id": "phoenix-indie",
+  "name": "Phoenix Indie"
+ },
+ {
+  "id": "pittsburgh-indie",
+  "name": "Pittsburgh Indie"
+ },
+ {
+  "id": "pontianak-indie",
+  "name": "Pontianak Indie"
+ },
+ {
+  "id": "portland-indie",
+  "name": "Portland Indie"
+ },
+ {
+  "id": "portsmouth-indie",
+  "name": "Portsmouth Indie"
+ },
+ {
+  "id": "pov-indie",
+  "name": "POV: Indie"
+ },
+ {
+  "id": "poznan-indie",
+  "name": "Poznan Indie"
+ },
+ {
+  "id": "prague-indie",
+  "name": "Prague Indie"
+ },
+ {
+  "id": "puglia-indie",
+  "name": "Puglia Indie"
+ },
+ {
+  "id": "pune-indie",
+  "name": "Pune Indie"
+ },
+ {
+  "id": "quebec-indie",
+  "name": "Quebec Indie"
+ },
+ {
+  "id": "reading-indie",
+  "name": "Reading Indie"
+ },
+ {
+  "id": "rennes-indie",
+  "name": "Rennes Indie"
+ },
+ {
+  "id": "rhode-island-indie",
+  "name": "Rhode Island Indie"
+ },
+ {
+  "id": "rio-grande-do-sul-indie",
+  "name": "Rio Grande do Sul Indie"
+ },
+ {
+  "id": "rochester-mn-indie",
+  "name": "Rochester, MN Indie"
+ },
+ {
+  "id": "rochester-ny-indie",
+  "name": "Rochester, NY Indie"
+ },
+ {
+  "id": "rogaland-indie",
+  "name": "Rogaland Indie"
+ },
+ {
+  "id": "rome-indie",
+  "name": "Rome Indie"
+ },
+ {
+  "id": "rosario-indie",
+  "name": "Rosario Indie"
+ },
+ {
+  "id": "rotterdam-indie",
+  "name": "Rotterdam Indie"
+ },
+ {
+  "id": "rva-indie",
+  "name": "RVA Indie"
+ },
+ {
+  "id": "sacramento-indie",
+  "name": "Sacramento Indie"
+ },
+ {
+  "id": "salzburg-indie",
+  "name": "Salzburg Indie"
+ },
+ {
+  "id": "san-antonio-indie",
+  "name": "San Antonio Indie"
+ },
+ {
+  "id": "san-diego-indie",
+  "name": "San Diego Indie"
+ },
+ {
+  "id": "san-marcos-tx-indie",
+  "name": "San Marcos, TX Indie"
+ },
+ {
+  "id": "santa-fe-indie",
+  "name": "Santa Fe Indie"
+ },
+ {
+  "id": "sardinia-indie",
+  "name": "Sardinia Indie"
+ },
+ {
+  "id": "saskatchewan-indie",
+  "name": "Saskatchewan Indie"
+ },
+ {
+  "id": "seattle-indie",
+  "name": "Seattle Indie"
+ },
+ {
+  "id": "semarang-indie",
+  "name": "Semarang Indie"
+ },
+ {
+  "id": "sevilla-indie",
+  "name": "Sevilla Indie"
+ },
+ {
+  "id": "shanghai-indie",
+  "name": "Shanghai Indie"
+ },
+ {
+  "id": "sheffield-indie",
+  "name": "Sheffield Indie"
+ },
+ {
+  "id": "sinaloa-indie",
+  "name": "Sinaloa Indie"
+ },
+ {
+  "id": "slc-indie",
+  "name": "SLC Indie"
+ },
+ {
+  "id": "socal-indie",
+  "name": "SoCal Indie"
+ },
+ {
+  "id": "sonora-indie",
+  "name": "Sonora Indie"
+ },
+ {
+  "id": "south-borneo-indie",
+  "name": "South Borneo Indie"
+ },
+ {
+  "id": "south-carolina-indie",
+  "name": "South Carolina Indie"
+ },
+ {
+  "id": "south-dakota-indie",
+  "name": "South Dakota Indie"
+ },
+ {
+  "id": "southampton-indie",
+  "name": "Southampton Indie"
+ },
+ {
+  "id": "southern-china-indie",
+  "name": "Southern China Indie"
+ },
+ {
+  "id": "springfield-mo-indie",
+  "name": "Springfield, MO Indie"
+ },
+ {
+  "id": "st-petersburg-fl-indie",
+  "name": "St. Petersburg, FL Indie"
+ },
+ {
+  "id": "stl-indie",
+  "name": "STL Indie"
+ },
+ {
+  "id": "stockholm-indie",
+  "name": "Stockholm Indie"
+ },
+ {
+  "id": "stuttgart-indie",
+  "name": "Stuttgart Indie"
+ },
+ {
+  "id": "sulawesi-indie",
+  "name": "Sulawesi Indie"
+ },
+ {
+  "id": "surabaya-indie",
+  "name": "Surabaya Indie"
+ },
+ {
+  "id": "svensk-indie",
+  "name": "Svensk Indie"
+ },
+ {
+  "id": "swansea-indie",
+  "name": "Swansea Indie"
+ },
+ {
+  "id": "sydney-indie",
+  "name": "Sydney Indie"
+ },
+ {
+  "id": "tamaulipas-indie",
+  "name": "Tamaulipas Indie"
+ },
+ {
+  "id": "tampa-indie",
+  "name": "Tampa Indie"
+ },
+ {
+  "id": "tassie-indie",
+  "name": "Tassie Indie"
+ },
+ {
+  "id": "tempe-indie",
+  "name": "Tempe Indie"
+ },
+ {
+  "id": "tijuana-indie",
+  "name": "Tijuana Indie"
+ },
+ {
+  "id": "toronto-indie",
+  "name": "Toronto Indie"
+ },
+ {
+  "id": "triangle-indie",
+  "name": "Triangle Indie"
+ },
+ {
+  "id": "trondheim-indie",
+  "name": "Trondheim Indie"
+ },
+ {
+  "id": "tucson-indie",
+  "name": "Tucson Indie"
+ },
+ {
+  "id": "tulsa-indie",
+  "name": "Tulsa Indie"
+ },
+ {
+  "id": "turin-indie",
+  "name": "Turin Indie"
+ },
+ {
+  "id": "twin-cities-indie",
+  "name": "Twin Cities Indie"
+ },
+ {
+  "id": "umea-indie",
+  "name": "Umeå Indie"
+ },
+ {
+  "id": "uppsala-indie",
+  "name": "Uppsala Indie"
+ },
+ {
+  "id": "utah-indie",
+  "name": "Utah Indie"
+ },
+ {
+  "id": "vancouver-indie",
+  "name": "Vancouver Indie"
+ },
+ {
+  "id": "vegas-indie",
+  "name": "Vegas Indie"
+ },
+ {
+  "id": "veracruz-indie",
+  "name": "Veracruz Indie"
+ },
+ {
+  "id": "vermont-indie",
+  "name": "Vermont Indie"
+ },
+ {
+  "id": "victoria-bc-indie",
+  "name": "Victoria BC Indie"
+ },
+ {
+  "id": "vienna-indie",
+  "name": "Vienna Indie"
+ },
+ {
+  "id": "virginia-indie",
+  "name": "Virginia Indie"
+ },
+ {
+  "id": "warrington-indie",
+  "name": "Warrington Indie"
+ },
+ {
+  "id": "washington-indie",
+  "name": "Washington Indie"
+ },
+ {
+  "id": "wellington-indie",
+  "name": "Wellington Indie"
+ },
+ {
+  "id": "west-virginia-indie",
+  "name": "West Virginia Indie"
+ },
+ {
+  "id": "west-yorkshire-indie",
+  "name": "West Yorkshire Indie"
+ },
+ {
+  "id": "western-mass-indie",
+  "name": "Western Mass Indie"
+ },
+ {
+  "id": "windsor-on-indie",
+  "name": "Windsor ON Indie"
+ },
+ {
+  "id": "wisconsin-indie",
+  "name": "Wisconsin Indie"
+ },
+ {
+  "id": "worcester-ma-indie",
+  "name": "Worcester MA Indie"
+ },
+ {
+  "id": "wuhan-indie",
+  "name": "Wuhan Indie"
+ },
+ {
+  "id": "wyoming-indie",
+  "name": "Wyoming Indie"
+ },
+ {
+  "id": "yogyakarta-indie",
+  "name": "Yogyakarta Indie"
+ },
+ {
+  "id": "york-indie",
+  "name": "York Indie"
+ },
+ {
+  "id": "zurich-indie",
+  "name": "Zürich Indie"
+ },
+ {
+  "id": "accordion",
+  "name": "Accordion"
+ },
+ {
+  "id": "accordion-band",
+  "name": "Accordion Band"
+ },
+ {
+  "id": "andean-flute",
+  "name": "Andean Flute"
+ },
+ {
+  "id": "autoharp",
+  "name": "Autoharp"
+ },
+ {
+  "id": "bagpipe",
+  "name": "Bagpipe"
+ },
+ {
+  "id": "balalaika",
+  "name": "Balalaika"
+ },
+ {
+  "id": "bandoneon",
+  "name": "Bandoneon"
+ },
+ {
+  "id": "banjo",
+  "name": "Banjo"
+ },
+ {
+  "id": "bansuri",
+  "name": "Bansuri"
+ },
+ {
+  "id": "cello",
+  "name": "Cello"
+ },
+ {
+  "id": "cello-ensemble",
+  "name": "Cello Ensemble"
+ },
+ {
+  "id": "clarinet-ensemble",
+  "name": "Clarinet Ensemble"
+ },
+ {
+  "id": "clawhammer-banjo",
+  "name": "Clawhammer Banjo"
+ },
+ {
+  "id": "concertina",
+  "name": "Concertina"
+ },
+ {
+  "id": "contrabass",
+  "name": "Contrabass"
+ },
+ {
+  "id": "didgeridoo",
+  "name": "Didgeridoo"
+ },
+ {
+  "id": "dizi",
+  "name": "Dizi"
+ },
+ {
+  "id": "duduk",
+  "name": "Duduk"
+ },
+ {
+  "id": "erhu",
+  "name": "Erhu"
+ },
+ {
+  "id": "euphonium",
+  "name": "Euphonium"
+ },
+ {
+  "id": "flute-rock",
+  "name": "Flute Rock"
+ },
+ {
+  "id": "guzheng",
+  "name": "Guzheng"
+ },
+ {
+  "id": "hammered-dulcimer",
+  "name": "Hammered Dulcimer"
+ },
+ {
+  "id": "hammond-organ",
+  "name": "Hammond Organ"
+ },
+ {
+  "id": "harp",
+  "name": "Harp"
+ },
+ {
+  "id": "harpsichord",
+  "name": "Harpsichord"
+ },
+ {
+  "id": "jaw-harp",
+  "name": "Jaw Harp"
+ },
+ {
+  "id": "jazz-accordion",
+  "name": "Jazz Accordion"
+ },
+ {
+  "id": "jazz-clarinet",
+  "name": "Jazz Clarinet"
+ },
+ {
+  "id": "jazz-double-bass",
+  "name": "Jazz Double Bass"
+ },
+ {
+  "id": "jazz-flute",
+  "name": "Jazz Flute"
+ },
+ {
+  "id": "jazz-saxophone",
+  "name": "Jazz Saxophone"
+ },
+ {
+  "id": "jazz-trombone",
+  "name": "Jazz Trombone"
+ },
+ {
+  "id": "jazz-trumpet",
+  "name": "Jazz Trumpet"
+ },
+ {
+  "id": "jazz-violin",
+  "name": "Jazz Violin"
+ },
+ {
+  "id": "kora",
+  "name": "Kora"
+ },
+ {
+  "id": "koto",
+  "name": "Koto"
+ },
+ {
+  "id": "mandolin",
+  "name": "Mandolin"
+ },
+ {
+  "id": "mbira",
+  "name": "Mbira"
+ },
+ {
+  "id": "modern-cello",
+  "name": "Modern Cello"
+ },
+ {
+  "id": "mountain-dulcimer",
+  "name": "Mountain Dulcimer"
+ },
+ {
+  "id": "native-american-flute",
+  "name": "Native American Flute"
+ },
+ {
+  "id": "oud",
+  "name": "Oud"
+ },
+ {
+  "id": "pop-violin",
+  "name": "Pop Violin"
+ },
+ {
+  "id": "qanun",
+  "name": "Qanun"
+ },
+ {
+  "id": "recorder",
+  "name": "Recorder"
+ },
+ {
+  "id": "sacred-harp",
+  "name": "Sacred Harp"
+ },
+ {
+  "id": "santoor",
+  "name": "Santoor"
+ },
+ {
+  "id": "sarod",
+  "name": "Sarod"
+ },
+ {
+  "id": "saxophone-house",
+  "name": "Saxophone House"
+ },
+ {
+  "id": "saxophone-trio",
+  "name": "Saxophone Trio"
+ },
+ {
+  "id": "shamisen",
+  "name": "Shamisen"
+ },
+ {
+  "id": "sitar",
+  "name": "Sitar"
+ },
+ {
+  "id": "smooth-saxophone",
+  "name": "Smooth Saxophone"
+ },
+ {
+  "id": "steel-guitar",
+  "name": "Steel Guitar"
+ },
+ {
+  "id": "tabla",
+  "name": "Tabla"
+ },
+ {
+  "id": "theremin",
+  "name": "Theremin"
+ },
+ {
+  "id": "trombone-brasileiro",
+  "name": "Trombone Brasileiro"
+ },
+ {
+  "id": "trombone-ensemble",
+  "name": "Trombone Ensemble"
+ },
+ {
+  "id": "tuna-universitaria",
+  "name": "Tuna Universitaria"
+ },
+ {
+  "id": "ukulele",
+  "name": "Ukulele"
+ },
+ {
+  "id": "ukulele-cover",
+  "name": "Ukulele Cover"
+ },
+ {
+  "id": "viola",
+  "name": "Viola"
+ },
+ {
+  "id": "viola-caipira",
+  "name": "Viola Caipira"
+ },
+ {
+  "id": "viola-da-gamba",
+  "name": "Viola da Gamba"
+ }
+]
