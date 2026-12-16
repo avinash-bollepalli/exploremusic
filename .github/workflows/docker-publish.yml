@@ -1,0 +1,197 @@
+name: Main pipeline
+
+# Runs on every commit that lands on main (direct pushes and merged PRs).
+# Stages:
+#   0) create release git tag  ->  1) security scan  ->  2) build Docker image  ->  3) push to Docker Hub
+#
+# Versioning: semantic versions derived from the latest vX.Y.Z git tag using
+# Conventional Commits in the commits since that tag (for a squash-merged PR,
+# the PR title becomes the commit subject, so give PR titles a Conventional prefix):
+#   - "feat!:" / "fix!:" / any "BREAKING CHANGE" -> major bump
+#   - "feat:" / "feat(scope):"                    -> minor bump
+#   - anything else                               -> patch bump
+# The first release uses BASE_VERSION below.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Serialise runs so two commits landing close together cannot compute the same version.
+concurrency:
+  group: main-pipeline
+  cancel-in-progress: false
+
+env:
+  IMAGE_NAME: aviansh/exploremusic
+  BASE_VERSION: "0.1.0"
+
+jobs:
+  # ---------------------------------------------------------------------------
+  # Stage 0: work out the next semantic version and create its git tag
+  # ---------------------------------------------------------------------------
+  tag:
+    name: "0 · Create git tag"
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write        # required to push the release tag
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      major_minor: ${{ steps.version.outputs.major_minor }}
+    steps:
+      - name: Checkout (full history and tags)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      - name: Determine next semantic version
+        id: version
+        run: |
+          set -euo pipefail
+
+          LAST_TAG=$(git tag --list 'v[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname | head -n1 || true)
+
+          if [ -z "$LAST_TAG" ]; then
+            VERSION="$BASE_VERSION"
+            echo "No previous release tag found; using base version $VERSION."
+          else
+            LAST=${LAST_TAG#v}
+            IFS=. read -r MAJ MIN PAT <<< "$LAST"
+            MSGS=$(git log "${LAST_TAG}..HEAD" --format='%s%n%b')
+
+            if echo "$MSGS" | grep -Eq '^[a-z]+(\([^)]*\))?!:|BREAKING CHANGE'; then
+              VERSION="$((MAJ + 1)).0.0"
+            elif echo "$MSGS" | grep -Eq '^feat(\([^)]*\))?:'; then
+              VERSION="${MAJ}.$((MIN + 1)).0"
+            else
+              VERSION="${MAJ}.${MIN}.$((PAT + 1))"
+            fi
+            echo "Previous release: $LAST_TAG -> next release: $VERSION"
+          fi
+
+          if git rev-parse -q --verify "refs/tags/v${VERSION}" >/dev/null; then
+            echo "::error::Tag v${VERSION} already exists."
+            exit 1
+          fi
+
+          IFS=. read -r NMAJ NMIN _ <<< "$VERSION"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "major_minor=${NMAJ}.${NMIN}" >> "$GITHUB_OUTPUT"
+
+      - name: Create and push git tag
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git tag -a "v${VERSION}" -m "Release v${VERSION}" "$GITHUB_SHA"
+          git push origin "refs/tags/v${VERSION}"
+
+  # ---------------------------------------------------------------------------
+  # Stage 1: security scanning (placeholders until the scanners are wired up)
+  # ---------------------------------------------------------------------------
+  scan:
+    name: "1 · Security scan"
+    needs: tag
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: SonarQube scan (placeholder)
+        run: echo 'TODO - SonarQube analysis not implemented yet.'
+
+      - name: Veracode scan (placeholder)
+        run: echo 'TODO - Veracode static analysis not implemented yet.'
+
+  # ---------------------------------------------------------------------------
+  # Stage 2: build the Docker image, tagged with the version from stage 0
+  # ---------------------------------------------------------------------------
+  build:
+    name: "2 · Build Docker image"
+    needs: [tag, scan]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build image (linux/amd64)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ./Dockerfile
+          platforms: linux/amd64
+          load: true            # keep the image locally so stage 3 can push it
+          push: false
+          tags: ${{ env.IMAGE_NAME }}:${{ needs.tag.outputs.version }}
+          labels: |
+            org.opencontainers.image.version=${{ needs.tag.outputs.version }}
+            org.opencontainers.image.revision=${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Export image as artifact
+        env:
+          IMAGE_REF: ${{ env.IMAGE_NAME }}:${{ needs.tag.outputs.version }}
+        run: docker save "$IMAGE_REF" | gzip > exploremusic-image.tar.gz
+
+      - name: Upload image artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: docker-image
+          path: exploremusic-image.tar.gz
+          retention-days: 1
+
+  # ---------------------------------------------------------------------------
+  # Stage 3: push the image to Docker Hub under its semantic version tags
+  # ---------------------------------------------------------------------------
+  push:
+    name: "3 · Push to Docker Hub"
+    needs: [tag, build]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download image artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: docker-image
+
+      - name: Load image
+        run: gunzip -c exploremusic-image.tar.gz | docker load
+
+      - name: Log in to Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Docker tags
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.IMAGE_NAME }}
+          tags: |
+            type=raw,value=${{ needs.tag.outputs.version }}
+            type=raw,value=${{ needs.tag.outputs.major_minor }}
+            type=raw,value=latest
+            type=sha
+
+      - name: Tag and push
+        env:
+          SOURCE_IMAGE: ${{ env.IMAGE_NAME }}:${{ needs.tag.outputs.version }}
+          TAGS: ${{ steps.meta.outputs.tags }}
+        run: |
+          set -euo pipefail
+          while IFS= read -r TAG; do
+            [ -z "$TAG" ] && continue
+            echo "Pushing $TAG"
+            docker tag "$SOURCE_IMAGE" "$TAG"
+            docker push "$TAG"
+          done <<< "$TAGS"
