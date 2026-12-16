@@ -1,0 +1,22 @@
+# VCS and editor metadata
+.git
+.gitignore
+.claude
+.idea
+.vscode
+
+# Local dependency and build output (rebuilt inside the image)
+node_modules
+ui/node_modules
+ui/node
+ui/dist
+dist
+service/target
+target
+
+# Secrets must never enter the build context
+.env
+.env.*
+
+# Docs and notes are not needed to build the image
+*.md
